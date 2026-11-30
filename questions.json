@@ -3651,57 +3651,67 @@
     "answer": 0
   },
   {
-    "question": "SDLC scenario: Staff assess whether a completed booking app supports their appointment workflow. What are they checking?",
+    "question": "SDLC scenario: A team adopts DevOps and short feedback loops. What happens to requirements, design and testing?",
     "choices": [
-      "Source formatting",
-      "Fitness for intended use",
-      "Compilation success",
-      "Archive naming"
-    ],
-    "answer": 1
-  },
-  {
-    "question": "SDLC scenario: A library-app team estimates cost, staffing and delivery risks before commitment. Which activity?",
-    "choices": [
-      "Deployment",
-      "Maintenance",
-      "Development",
-      "Planning"
-    ],
-    "answer": 3
-  },
-  {
-    "question": "SDLC scenario: One requirement combines independently changeable password reset and invoice export. What improves conciseness?",
-    "choices": [
-      "Split into focused requirements",
-      "Add more unrelated behavior",
-      "Keep both under a shorter heading",
-      "Remove their acceptance conditions"
-    ],
-    "answer": 0
-  },
-  {
-    "question": "SDLC scenario: Reviewers clarify approval rules before coding to prevent defects. Which practice is this?",
-    "choices": [
-      "Production rollback",
-      "Post-release repair",
-      "Early quality assurance",
-      "Defect confirmation"
+      "They become deployment activities only",
+      "They end once automation starts",
+      "They remain lifecycle activities",
+      "They require containers to exist"
     ],
     "answer": 2
   },
   {
-    "question": "SDLC scenario: Before implementation, a team defines a travel app’s components, interfaces and screens. Which activity?",
+    "question": "SDLC scenario: An approval requirement omits who may approve, and no other rule supplies that information. Which quality gap is present?",
     "choices": [
-      "Maintenance",
-      "Design",
-      "Deployment",
-      "Development"
+      "Incomplete requirement",
+      "Duplicate requirement",
+      "Measured performance failure",
+      "Uncontrolled release number"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "SDLC scenario: A rare export failure could destroy important records. Which risk dimension describes the harm, rather than how often it occurs?",
+    "choices": [
+      "Likelihood",
+      "Execution duration",
+      "Feature count",
+      "Impact"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "SDLC scenario: After release, reviewed user feedback identifies a new business need. How should the lifecycle treat it?",
+    "choices": [
+      "Proof the original release failed",
+      "Input to another iteration",
+      "A reason to skip requirements",
+      "A change automatically approved"
     ],
     "answer": 1
   },
   {
-    "question": "SDLC scenario: Programmers translate an agreed booking design into executable code. Which activity?",
+    "question": "SDLC scenario: A school checks staffing, cost and major delivery risks before committing to an app. Which activity?",
+    "choices": [
+      "Deployment",
+      "Development",
+      "Planning",
+      "Maintenance"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "SDLC scenario: Before coding, a hospital team defines system components, data exchanges and screens. Which activity is this?",
+    "choices": [
+      "Design",
+      "Deployment",
+      "Maintenance",
+      "Development"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "SDLC scenario: A programmer implements an agreed warehouse design as executable software. Which lifecycle activity is occurring?",
     "choices": [
       "Planning",
       "Requirements analysis",
@@ -3711,693 +3721,683 @@
     "answer": 3
   },
   {
-    "question": "SDLC scenario: A released billing app receives a verified production-fault repair. Which activity includes this?",
+    "question": "SDLC scenario: A payment rule covers positive amounts but says nothing about zero. What should requirements review do before asserting zero’s expected result?",
     "choices": [
-      "Maintenance",
-      "Initial planning",
-      "Designing a new product",
-      "Requirements discovery only"
+      "Copy the current program’s result",
+      "Obtain the intended zero-amount rule",
+      "Assume zero is always accepted",
+      "Assume zero is always rejected"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "SDLC scenario: Staff successfully follow a paper prototype’s claims workflow. Which conclusion can that evidence support?",
+    "choices": [
+      "Production response times meet limits",
+      "Implemented data saving is reliable",
+      "The proposed flow is understandable",
+      "The final system has no defects"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "SDLC scenario: Release criteria require a support contact and recovery instructions. Function tests pass, but both handoff items are absent. What should readiness review require?",
+    "choices": [
+      "Complete and verify the operational handoff",
+      "Treat function passes as handoff proof",
+      "Publish instructions after the first incident",
+      "Provide contact details without recovery steps"
     ],
     "answer": 0
   },
   {
-    "question": "SDLC scenario: A portal specification mixes behavior and operating targets. Which is a functional requirement?",
+    "question": "SDLC scenario: A booking specification lists behavior and operating constraints. Which statement is a functional requirement?",
     "choices": [
-      "Respond within two seconds",
-      "Remain available 99.5% of the month",
-      "Reset expired passwords",
-      "Use at most 20 GB of storage"
-    ],
-    "answer": 2
-  },
-  {
-    "question": "SDLC scenario: A sequential project receives a new language request after requirements approval. What should precede committing to it?",
-    "choices": [
-      "Implement immediately",
-      "Assess impacts and obtain controlled approval",
-      "Reject every post-approval change",
-      "Add it silently to the current baseline"
-    ],
-    "answer": 1
-  },
-  {
-    "question": "SDLC scenario: A search requirement says “fast.” Which agreement makes its performance objectively assessable?",
-    "choices": [
-      "The developer’s preferred speed",
-      "The current build’s average alone",
-      "A reviewer saying it feels fast",
-      "A response threshold under a defined workload"
+      "Respond within three seconds",
+      "Use at most two gigabytes",
+      "Remain available 99.5% monthly",
+      "Cancel an existing appointment"
     ],
     "answer": 3
   },
   {
-    "question": "SDLC scenario: Two equally approved rules require and forbid approval for the same refund. No precedence exists. What should requirements review do?",
+    "question": "SDLC scenario: A sequential project receives a new report request after baseline approval. What should happen before implementation is promised?",
     "choices": [
-      "Resolve the conflict with stakeholders",
-      "Choose whichever was coded first",
-      "Keep both unchanged",
-      "Let each developer choose"
+      "Implement under the old approval",
+      "Assess impacts and obtain change approval",
+      "Reject all later requests automatically",
+      "Revise the baseline without review"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "SDLC scenario: A specification is reordered and its page numbers change. What keeps existing test links tied to the same requirements?",
+    "choices": [
+      "Current page numbers only",
+      "The document filename only",
+      "Stable unique requirement IDs",
+      "The newest section heading only"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "SDLC scenario: A rule change reaches web and mobile through one shared library. Web checks pass; mobile has no checks. What does impact review require?",
+    "choices": [
+      "Check the affected mobile behavior too",
+      "Accept web evidence for both clients",
+      "Test only unrelated mobile settings",
+      "Ignore callers outside the changed repository"
     ],
     "answer": 0
   },
   {
-    "question": "SDLC scenario: Requirements move when a document is reorganized. What best preserves links to their tests?",
+    "question": "SDLC scenario: Fifty checks pass using only retail accounts. A change also affects business accounts. Which release assessment is supported?",
     "choices": [
-      "Current paragraph numbers",
-      "Page numbers alone",
-      "Stable unique requirement identifiers",
-      "The document filename alone"
-    ],
-    "answer": 2
-  },
-  {
-    "question": "SDLC scenario: Three teams submit code against different interface revisions. Which action prepares one identifiable, integrated release?",
-    "choices": [
-      "Assign a release number without integrating",
-      "Coordinate compatible versions, documents and release ID",
-      "Select each team’s newest file independently",
-      "Require only separate unit-test passes"
-    ],
-    "answer": 1
-  },
-  {
-    "question": "SDLC scenario: A terminal has a 256 MB memory limit. The design requires 600 MB RAM, although function tests pass. What must review resolve?",
-    "choices": [
-      "Approve from function results alone",
-      "Raise the limit without agreement",
-      "Measure startup before loading only",
-      "Redesign resource use and verify the required terminal"
+      "All account types are proven correct",
+      "Fifty passes cancel the coverage gap",
+      "Business accounts are proven defective",
+      "Retail evidence exists; business coverage is missing"
     ],
     "answer": 3
   },
   {
-    "question": "SDLC scenario: Design must never silently overwrite another saved edit. Single-user saving passes; two editors save stale whole records and one edit vanishes. What should change?",
+    "question": "SDLC scenario: A hospital screen must hide prior-patient data before another user enters. Server logout succeeds, but the old patient remains onscreen. What must design review address?",
     "choices": [
-      "Keep last-save-wins because each save succeeds",
-      "Shorten save intervals without detecting conflicts",
-      "Detect stale edits and resolve conflicts before overwriting",
-      "Retest only single-user saving"
-    ],
-    "answer": 2
-  },
-  {
-    "question": "SDLC scenario: Package A passed acceptance. Rebuilt B has different bytes but the same version label. Which release approach preserves that evidence?",
-    "choices": [
-      "Treat the label as proof B passed",
-      "Deploy B because compilation passed",
-      "Deploy A, or qualify B before deploying it",
-      "Rename B to match A’s archive"
-    ],
-    "answer": 2
-  },
-  {
-    "question": "SDLC scenario: Bank rules close accounts by each branch’s local date. A central-date design passes one branch but misdates another. What should change?",
-    "choices": [
-      "Use the passing branch’s date everywhere",
-      "Preserve branch time context and verify both rules",
-      "Retest only the passing branch",
-      "Change the requirement to match the server"
+      "Accept server logout as complete evidence",
+      "Clear protected screen state during handover",
+      "Hide data only after the next login",
+      "Keep the display until its cache expires"
     ],
     "answer": 1
   },
   {
-    "question": "SDLC scenario: Three releases omitted regional rules; each defect was repaired. What additionally addresses recurrence?",
+    "question": "SDLC scenario: A legacy shipping service receives no new requests, but queued orders still need its formatter. Its replacement cannot read them. What must precede shutdown?",
     "choices": [
-      "Repair only this release again",
-      "Add more unrelated UI checks",
-      "Declare prior fixes sufficient",
-      "Improve rule handoff reviews and verify the new repair"
+      "Use zero incoming traffic as completion proof",
+      "Discard the queue as obsolete work",
+      "Finish or migrate and verify queued work",
+      "Check only new-service requests"
     ],
-    "answer": 3
+    "answer": 2
   },
   {
-    "question": "SDLC scenario: Routing matches the approved design, but dispatchers cannot complete emergency work. Which interpretation fits both findings?",
+    "question": "SDLC scenario: A shared record must never silently lose saved edits. Two editors save old copies; the later save removes the first edit. What should the design do?",
     "choices": [
-      "Design verification can pass while intended-use validation fails",
-      "Both findings prove complete quality",
-      "Verification must fail solely from user dissatisfaction",
-      "Validation passes because design matches"
+      "Detect stale edits and handle the conflict",
+      "Accept whichever save finishes last",
+      "Repeat single-user save tests only",
+      "Shorten save intervals without conflict handling"
     ],
     "answer": 0
   },
   {
-    "question": "SDLC scenario: Delivery is free only with an active voucher AND order ≥50; otherwise premium members pay 2, others 5. A premium member orders: 60/active, 40/active, 60/expired. Expected fees?",
+    "question": "SDLC scenario: A claims app matches its approved design, yet clerks cannot complete the intended claims workflow. Which interpretation fits both observations?",
     "choices": [
-      "0, 0, 2",
-      "0, 2, 0",
-      "0, 2, 2",
-      "2, 2, 2"
-    ],
-    "answer": 2
-  },
-  {
-    "question": "SDLC scenario: Log every attempt’s outcome under its business ID; retries retain that ID; never log private notes. ID 7 fails, then succeeds on retry. Which trace complies?",
-    "choices": [
-      "7/Fail; 8/Pass; no note",
-      "7/Fail; 7/Pass; no note",
-      "7/Pass only; no note",
-      "7/Fail; 7/Pass; encrypted note"
-    ],
-    "answer": 1
-  },
-  {
-    "question": "SDLC scenario: Search is mandatory (2 days). Optional Export costs 2 plus its required formatter (2); optional History costs 1. Budget: 5 days. Which complete plan fits?",
-    "choices": [
-      "Search + Export (4)",
-      "Search + Export + Formatter (6)",
-      "Export + Formatter + History (5)",
-      "Search + History (3)"
+      "Both findings prove full acceptance",
+      "Validation passes because design matches",
+      "Design verification must always fail too",
+      "Verification can pass while validation fails"
     ],
     "answer": 3
   },
   {
-    "question": "SDLC scenario: Service must survive either power zone failing. Apps span A/B, but both database copies are in A. Apps require a database. What is missing?",
+    "question": "SDLC scenario: Planning rule: risk=probability×loss; sum risks. A:20%/100; B:5%/1000. Budget funds X (A→2%) OR Y (B→1%); other probabilities stay unchanged. Which gives the lowest total?",
     "choices": [
-      "A usable database copy outside A",
-      "A third database copy in A",
-      "More app instances in B only",
-      "Moving both apps into A"
-    ],
-    "answer": 0
-  },
-  {
-    "question": "SDLC scenario: Export must include all five start-time records exactly once in ID order. Live rows can change; calls return at most two rows. Which design works?",
-    "choices": [
-      "Live offset pages until exhausted",
-      "New snapshot for each ordered page",
-      "One frozen view; ID-ordered pages until exhausted",
-      "One unpaged call for all rows"
-    ],
-    "answer": 2
-  },
-  {
-    "question": "SDLC scenario: A tariff version pairs fee and tax. Keep the old pair active until BOTH new values validate, then switch together. New fee passes; tax fails. What now?",
-    "choices": [
-      "Activate new fee; retain old tax",
-      "Keep old pair; fix/validate both; switch together",
-      "Activate both; repair tax afterward",
-      "Keep old pair; switch after fee recheck only"
+      "X: 52",
+      "Y: 30",
+      "X: 2",
+      "Y: 10"
     ],
     "answer": 1
   },
   {
-    "question": "STLC scenario: QA tests the complete integrated application against its specified requirements. Which testing level is this?",
+    "question": "SDLC scenario: Shipment requires earlier approval; cancellation BEFORE shipment forbids it. Later cancellation only logs a request. Histories: A approve→ship→cancel; B approve→cancel→ship. Which violates the rules?",
     "choices": [
+      "A only",
+      "Both histories",
+      "B only",
+      "Neither history"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "SDLC scenario: QA approval requires tests AFTER staging deployment; staging deployment requires release approval; release approval requires QA approval. No gate is satisfied. Which proposed plan is defensible?",
+    "choices": [
+      "Run all activities in parallel unchanged",
+      "Resolve circular prerequisites before commitment",
+      "Deploy first and approve afterward",
+      "Approve QA before staging tests"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "SDLC scenario: Delete only Archived AND unheld records; abort the whole batch if more than two qualify. A,D,E are Archived/unheld; B Active/unheld; C Archived/held. Required result?",
+    "choices": [
+      "Delete the first two qualifiers",
+      "Delete all three qualifiers",
+      "Delete B and C instead",
+      "Abort; delete no records"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "SDLC scenario: Core is mandatory (2 days). Optional Charts costs 2 plus its required adapter (2); optional History costs 1. Budget:5 days. Which complete plan fits?",
+    "choices": [
+      "Core + Charts (4)",
+      "Core + History (3)",
+      "Core + Charts + Adapter (6)",
+      "Charts + Adapter + History (5)"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "SDLC scenario: A pricing version pairs rate and fee. Keep the old pair until BOTH new values validate, then activate together. Rate passes; fee fails. What now?",
+    "choices": [
+      "Activate new rate with old fee",
+      "Activate both before repairing the fee",
+      "Keep old; fix/validate both; switch together",
+      "Switch after rechecking only the rate"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "STLC scenario: A case expects a receipt. Execution instead shows 'Receipt absent'. Which case field records that observation?",
+    "choices": [
+      "Expected results",
+      "Actual results",
+      "Prerequisites",
+      "Requirement ID"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "STLC scenario: QA lists test tasks with estimated start and finish times. Which test-plan section contains this information?",
+    "choices": [
+      "Test schedules",
+      "Defect lifecycle",
+      "User roles",
+      "Expected results"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "STLC scenario: An import test needs a representative input file and its record values. Which test-resource requirement should specify them?",
+    "choices": [
+      "Hardware capacity",
+      "Personnel allocation",
+      "Tool installation",
+      "Test data"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "STLC scenario: Two modules passed their individual tests. QA now checks the interface carrying data between them. Which testing level fits?",
+    "choices": [
+      "Acceptance testing",
       "Unit testing",
-      "Integration of two units",
-      "System testing",
-      "User acceptance testing"
+      "Integration testing",
+      "Usability testing"
     ],
     "answer": 2
   },
   {
-    "question": "STLC scenario: The screen-reader tool is installed and available, but assigned testers have not learned to operate it. Which test-plan provision closes this gap?",
-    "choices": [
-      "Training for assigned responsibilities",
-      "Defect closure rules",
-      "Executed-case pass rate",
-      "Excluded product features"
-    ],
-    "answer": 0
-  },
-  {
-    "question": "STLC scenario: The plan requires a test-summary document delivered Friday. What is that document in the plan?",
-    "choices": [
-      "A test prerequisite",
-      "A product requirement",
-      "A test environment",
-      "A test deliverable"
-    ],
-    "answer": 3
-  },
-  {
-    "question": "STLC scenario: One case runs as a cashier and another as a supervisor. Which case field identifies these actors?",
-    "choices": [
-      "Test-case ID",
-      "User role",
-      "Actual result",
-      "Postcondition"
-    ],
-    "answer": 1
-  },
-  {
-    "question": "STLC scenario: Booking is included but payroll is excluded from this cycle. Which test-plan item states that boundary?",
+    "question": "STLC scenario: This cycle covers returns but excludes delivery tracking. Which planning item records these inclusions and exclusions?",
     "choices": [
       "Test scope",
-      "Defect severity",
-      "Actual results",
-      "Test-data values"
+      "Defect status",
+      "Test author",
+      "Actual outcome"
     ],
     "answer": 0
   },
   {
-    "question": "STLC scenario: Reviewed cases and available test data are required before execution starts. What are these requirements called?",
+    "question": "STLC scenario: The required tracing tool works, but assigned testers cannot operate it yet. Which planning provision addresses this readiness gap?",
     "choices": [
+      "Test scope",
       "Exit criteria",
-      "Actual results",
-      "Entry criteria",
-      "Closed defects"
+      "Defect priority",
+      "Team training"
     ],
-    "answer": 2
+    "answer": 3
   },
   {
-    "question": "STLC scenario: Case TC-9 checks consent rule CNS-8. Which reference preserves traceability from the case to that rule?",
+    "question": "STLC scenario: Case C12 verifies refund requirement RF-6. Which case field directly preserves this requirement-to-test relationship?",
     "choices": [
-      "Execution duration",
-      "Screenshot filename",
+      "Execution time",
+      "Requirement ID RF-6",
       "Tester initials",
-      "Requirement ID CNS-8"
-    ],
-    "answer": 3
-  },
-  {
-    "question": "STLC scenario: Kiosk transactions calculate correctly, but first-time users struggle to find Cancel. Which testing focus directly examines this difficulty?",
-    "choices": [
-      "Repeated calculation checks",
-      "Usability testing",
-      "Sustained-load testing",
-      "Confirmation of a tax fix"
+      "Screenshot location"
     ],
     "answer": 1
   },
   {
-    "question": "STLC scenario: With users and dataset size fixed, a four-hour run checks gradual slowdown. Which testing focus matches the changed duration?",
+    "question": "STLC scenario: Acceptance requires checkout using only a keyboard. The mouse flow passes. Which next check directly tests the uncovered requirement?",
     "choices": [
-      "Increasing concurrent-user load",
-      "Increasing data volume",
-      "Endurance over sustained duration",
-      "Changing authorization roles"
+      "Repeat checkout with the mouse",
+      "Measure server response time",
+      "Complete checkout without a mouse",
+      "Inspect checkout colours only"
     ],
     "answer": 2
   },
   {
-    "question": "STLC scenario: Developers offer to execute changed functions' unit tests; QA coordinates wider testing. Which plan avoids assigning unit testing exclusively to QA?",
+    "question": "STLC scenario: A policy permits three simultaneous sessions. QA logs in and out four times sequentially. How should the case test the limit?",
     "choices": [
-      "Agree developer execution and share results",
-      "Require QA alone to execute every unit test",
-      "Drop unit tests outside QA ownership",
-      "Rename developer unit checks as UAT"
+      "Keep three sessions active; attempt a fourth",
+      "Repeat four sequential logins faster",
+      "Open and close one session three times",
+      "Use four different passwords sequentially"
     ],
     "answer": 0
   },
   {
-    "question": "STLC scenario: A test creates draft X. Baseline record Y must remain. Which cleanup meets both conditions?",
+    "question": "STLC scenario: A vendor sandbox is unavailable. The plan permits independent local checks during outages. Which execution response follows that contingency?",
     "choices": [
-      "Delete X and Y",
-      "Open a fresh browser only",
-      "Keep X after a passing check",
-      "Delete X; preserve Y"
-    ],
-    "answer": 3
-  },
-  {
-    "question": "STLC scenario: An input accepts 4–18 characters inclusive. Which set covers both valid edges and their nearest invalid neighbors?",
-    "choices": [
-      "4, 8, 12, 18",
-      "3, 4, 18, 19",
-      "3, 8, 12, 19",
-      "5, 8, 17, 18"
+      "Mark all cases passed",
+      "Record the dependency; run independent checks",
+      "Change every expected result",
+      "Wait without reporting any impact"
     ],
     "answer": 1
   },
   {
-    "question": "STLC scenario: A defect report contains only 'Import failed' and a screenshot. What addition best supports reproduction and assessment?",
+    "question": "STLC scenario: This workflow allows Fixed → Verified only after tester confirmation on the fixed build. A developer marks Fixed; that build is unavailable. What should QA do?",
     "choices": [
-      "Only a higher priority",
-      "Only another screenshot name",
-      "Environment, input, steps, expected/actual outcomes",
-      "Only the tester initials"
+      "Mark Verified from the developer comment",
+      "Close the defect without execution",
+      "Rerun the older build as confirmation",
+      "Obtain the fixed build before confirmation"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "STLC scenario: A label accepts 8–24 characters inclusive. Which set covers both valid limits and their nearest invalid neighbours?",
+    "choices": [
+      "8, 12, 20, 24",
+      "7, 12, 20, 25",
+      "7, 8, 24, 25",
+      "9, 12, 23, 24"
     ],
     "answer": 2
   },
   {
-    "question": "STLC scenario: Site dates use fixed UTC−5. At Jan 15 02:00 UTC, the app shows Jan 14 but a test expects Jan 15. What should QA establish?",
+    "question": "STLC scenario: An export defect includes build, environment and expected/actual outcomes, but no reproduction path. Which addition most helps another tester reproduce it?",
     "choices": [
-      "Jan 14 follows the rule; verify fixture/configuration",
-      "UTC dates always override site rules",
-      "Any displayed date is acceptable",
-      "Different dates prove an intermittent failure"
+      "Exact input and ordered actions",
+      "Only a higher severity label",
+      "Only the number of earlier defects",
+      "Only a new screenshot filename"
     ],
     "answer": 0
   },
   {
-    "question": "STLC scenario: Failed tests must retain evidence before deleting fixtures; cleanup must run after pass or fail. Which runner behavior satisfies both rules?",
+    "question": "STLC scenario: A rule requires code '0012' unchanged. The app shows '12', but a test converts both to numbers and passes. Which correction detects this defect?",
     "choices": [
-      "Delete fixtures before capturing failures",
-      "Capture failure evidence, always clean up, retain Fail",
-      "Capture evidence but skip failed-run cleanup",
-      "Clean up and convert failures to Pass"
-    ],
-    "answer": 1
-  },
-  {
-    "question": "STLC scenario: A 2s limit fails. Client elapsed times from the click: request sent at 4.5s, reply at 4.6s, display at 4.7s; server processing 30ms. Investigate which segment first?",
-    "choices": [
-      "Server execution as the dominant delay",
-      "Database tuning without further evidence",
-      "Passing HTTP status instead of elapsed time",
-      "Client work before request dispatch"
+      "Accept either representation after conversion",
+      "Check only that some digits appear",
+      "Compare the displayed value with numeric 12",
+      "Compare the exact string with '0012'"
     ],
     "answer": 3
   },
   {
-    "question": "STLC scenario: Normal cancel/resume passes. One failure followed Back during resumption after a network interruption. With 15min to explore, which charter best investigates that evidence?",
+    "question": "STLC scenario: Approved R2 requires two receipts; case C1 still expects one under R1. Build B creates two and C1 fails. What should QA do?",
     "choices": [
-      "Repeat normal cancel/resume; count passes",
-      "Explore unrelated menus; reuse old screenshot",
-      "Vary interruption/Back timing; capture states and paths",
-      "Repeat one timing; infer all variants pass"
+      "Log B as faulty under obsolete R1",
+      "Change actual results to one receipt",
+      "Update C1 to R2, review and rerun",
+      "Delete C1 without replacement coverage"
     ],
     "answer": 2
   },
   {
-    "question": "STLC scenario: A fixed name normalizer serves profile saving and exports; the footer is independent. The original failure now passes. Which additional regression checks follow dependencies?",
+    "question": "STLC scenario: Two defects have title 'Save failed', but occur in different components with different errors. Which triage action best avoids wrongly merging independent failures?",
     "choices": [
-      "Repeat only the original failing case",
-      "Save profiles and check exported names",
-      "Check only the independent footer",
-      "Assume every feature has identical risk"
-    ],
-    "answer": 1
-  },
-  {
-    "question": "STLC scenario: An unchanged build/input fails, then passes on immediate retry without a fix. What report and follow-up does this evidence support?",
-    "choices": [
-      "Retain both runs; investigate differing conditions",
-      "Keep only the pass and declare it fixed",
-      "Declare every future run will fail",
-      "Change expectations to permit either outcome"
+      "Compare inputs, steps, components and logs",
+      "Merge them because the titles match",
+      "Discard whichever report arrived later",
+      "Close both after one component is fixed"
     ],
     "answer": 0
   },
   {
-    "question": "STLC scenario: Fail=mismatch; Blocked=unmet prerequisite; Not Run=ready/unattempted. Smoke S fails then passes unchanged. D requires review of both runs before starting; review is pending. I is ready and unattempted. Report S/D/I:",
+    "question": "STLC scenario: Previous run A shows 'Done'; current run B is Pending. A test checks visible 'Done' and passes. Which assertion addresses the stale-result risk?",
     "choices": [
-      "Pass only / Pass / Not Run",
-      "Fail+Pass / Pass / Not Run",
-      "Fail+Pass / Not Run / Blocked",
-      "Fail+Pass / Blocked / Not Run"
-    ],
-    "answer": 3
-  },
-  {
-    "question": "STLC scenario: Exit requires critical cases Pass and every security case executed. Only the release owner may waive Blocked low-risk cases. Critical C passes; security S is unexecuted; low-risk L is Blocked with an owner waiver. What follows?",
-    "choices": [
-      "Release: C passes and L is waived",
-      "Hold: every waiver is prohibited",
-      "Hold: L waiver is valid; S gate remains unmet",
-      "Release: owner waiver also covers S"
-    ],
-    "answer": 2
-  },
-  {
-    "question": "STLC scenario: Baseline: 10 users / 10k rows / 15min. A failure uses 50 users / 1m rows / 4h. Only 3 extra runs are allowed, each changing one baseline factor. Which plan isolates load, volume and endurance? Format: users/rows/duration.",
-    "choices": [
-      "50/10k/15min; 10/1m/15min; 10/10k/4h",
-      "50/1m/15min; 10/1m/4h; 10/10k/15min",
-      "50/10k/4h; 10/1m/15min; 10/10k/15min",
-      "10/1m/15min; 10/1m/15min; 10/10k/4h"
-    ],
-    "answer": 0
-  },
-  {
-    "question": "STLC scenario: Tickets cost 4 each for first 3, then 2 each. Add 3 fee if subtotal < 20. For 5 tickets, app/shared helper give 18. Which independent expected total is justified?",
-    "choices": [
-      "18: both implementations agree",
-      "19: both tiers plus fee",
-      "23: all tickets cost 4 plus fee",
-      "16: both tiers without fee"
+      "Accept any visible completion from A or B",
+      "Require B's identity and completed state",
+      "Delete the expected completion-state check",
+      "Count the number of visible status labels"
     ],
     "answer": 1
   },
   {
-    "question": "STLC scenario: A manager may approve only another person's Pending request; success sets Approved, denial changes nothing. The request starts Pending. The requester-manager tries, then a different manager tries twice. Which results and final state follow?",
+    "question": "STLC scenario: A repaired formatter serves invoice preview and PDF export; the help menu is independent. The original failure passes. Which regression checks follow the affected dependencies?",
     "choices": [
-      "Allow/Deny/Deny; Approved",
-      "Deny/Allow/Allow; Approved",
-      "Deny/Deny/Deny; Pending",
-      "Deny/Allow/Deny; Approved"
+      "Retest only the original failing input",
+      "Check only the independent help menu",
+      "Treat all features as equally affected",
+      "Check preview and exported invoice values"
     ],
     "answer": 3
   },
   {
-    "question": "STLC scenario: Only Pass+Fail count as executed; closure requires zero blocked cases. Of 40 cases, 21 Pass, 7 Fail, 12 Blocked. Which executed-pass rate / execution coverage / closure result is correct?",
+    "question": "STLC scenario: A check fails and then passes on the same build and input, without a fix. Which record and investigation preserve what is known?",
     "choices": [
-      "52.5% / 100% / allow",
-      "70% / 75% / hold",
-      "75% / 70% / hold",
-      "75% / 100% / allow"
+      "Erase the failure and declare fixed",
+      "Accept either result as the requirement",
+      "Retain both runs; compare their conditions",
+      "Report only the failure as permanent"
     ],
     "answer": 2
   },
   {
-    "question": "ServiceNow scenario: A configured component automatically updates Incident fields on the server when record-creation conditions match. Which component supplies this behavior?",
+    "question": "STLC scenario: A wallet starts at 20. Payment succeeds only if amount + 2 fee fits the balance; denial changes nothing. Payments: 8, then 10, then 6. Outcomes/final balance?",
     "choices": [
-      "A Client Script",
-      "A catalog description",
-      "A Business Rule",
-      "A knowledge article"
+      "Allow/Deny/Allow; 2",
+      "Allow/Allow/Deny; 2",
+      "Allow/Deny/Deny; 10",
+      "Allow/Deny/Allow; 6"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "STLC scenario: One seat remains. Reserve only if available; cancellation restores an accepted reservation once. Two requests race, the accepted one cancels twice, then another request arrives. Expected initial accepts / restorations / final result?",
+    "choices": [
+      "2 / 1 / accepted",
+      "1 / 1 / accepted",
+      "1 / 2 / accepted",
+      "1 / 0 / denied"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "STLC scenario: X covers A/B; Y covers B/C; Z covers A. Policy invalidates a whole case touching changed B. All passed before B changed; X then passes again. Which coverage is current?",
+    "choices": [
+      "A/B/C: retain old Y",
+      "A only: discard new X",
+      "B/C only: discard old Z",
+      "A/B; C needs a new run"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "STLC scenario: Parking costs 3/hour for the first 2 hours, then 2/hour. Add 4 fee if subtotal < 15. For 5 hours, app/shared helper give 13. Independent expected total?",
+    "choices": [
+      "13: app and helper agree",
+      "12: omit the extra fee",
+      "16: apply both tiers and fee",
+      "19: charge every hour at 3 plus fee"
     ],
     "answer": 2
   },
   {
-    "question": "ServiceNow scenario: A team needs to store servers, applications and the relationships between these configuration items. Which ServiceNow area primarily stores this information?",
+    "question": "STLC scenario: Exit needs critical checks Pass and all security checks executed. Only blocked low-risk checks may be owner-waived. Critical checks pass; blocked low-risk L is owner-waived; security S is unexecuted. Decision?",
     "choices": [
-      "CMDB",
+      "Exit: L waiver covers S",
+      "Hold: S unexecuted; L waiver valid",
+      "Exit: critical passes suffice",
+      "Hold: waivers never permitted"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "STLC scenario: Only Pass+Fail count as executed; closure requires zero Blocked. Of 50 cases: 24 Pass, 6 Fail, 20 Blocked. Executed-pass rate / execution coverage / closure?",
+    "choices": [
+      "80% / 60% / hold",
+      "48% / 100% / allow",
+      "60% / 80% / hold",
+      "80% / 100% / allow"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "ServiceNow scenario: A support team publishes reusable troubleshooting articles. Which area primarily manages those articles?",
+    "choices": [
       "Service Catalog",
       "Knowledge Management",
-      "Customer Service Management"
-    ],
-    "answer": 0
-  },
-  {
-    "question": "ServiceNow scenario: Employees need tracked cases for employment verification and benefits questions. Which ServiceNow area primarily manages these employee HR services?",
-    "choices": [
-      "IT Asset Management",
-      "Customer Service Management",
-      "Change Management",
-      "HR Service Delivery"
-    ],
-    "answer": 3
-  },
-  {
-    "question": "ServiceNow scenario: A team monitors whether agreed response and resolution targets are being met. Which process primarily monitors and manages these service-level agreements?",
-    "choices": [
-      "Knowledge Management",
-      "Service Level Management",
-      "Change Management",
+      "Incident Management",
       "Configuration Management"
     ],
     "answer": 1
   },
   {
-    "question": "ServiceNow scenario: An asset code must contain exactly two uppercase letters followed by four digits. All other fields are valid. Which code must be rejected?",
-    "choices": [
-      "AB0120",
-      "XY9999",
-      "AB120",
-      "CD0000"
-    ],
-    "answer": 2
-  },
-  {
-    "question": "ServiceNow scenario: Policy allows employees, but not contractors, to view or request a catalog item. It is hidden from contractors' lists. Which check tests the remaining direct-access risk?",
-    "choices": [
-      "Contractor opens its URL: access denied",
-      "Administrator opens its URL: access allowed",
-      "Employee opens a different item",
-      "Contractor sees its renamed catalog label"
-    ],
-    "answer": 0
-  },
-  {
-    "question": "ServiceNow scenario: Case submission must use the selected Account and one of its Contacts. Account North is selected with Contact S1 from South; other fields are valid. Expected result?",
-    "choices": [
-      "Save North/S1 unchanged",
-      "Silently switch Account to South",
-      "Save North without a Contact",
-      "Reject the mismatched Account/Contact pair"
-    ],
-    "answer": 3
-  },
-  {
-    "question": "ServiceNow scenario: Asset policy permits one current assignee and retains assignment history. A laptop transfers from A to B. Which result satisfies both rules?",
-    "choices": [
-      "A and B remain current",
-      "B current; A retained in history",
-      "A current; B only in history",
-      "B current; A's history erased"
-    ],
-    "answer": 1
-  },
-  {
-    "question": "ServiceNow scenario: Closing a change requires completed implementation AND successful post-change validation. Implementation is complete; validation has not run. Both UI and API allow closure. What follows?",
-    "choices": [
-      "Only API closure fails",
-      "Implementation alone satisfies closure",
-      "Both channels permit premature closure",
-      "Later reopening satisfies the missing gate"
-    ],
-    "answer": 2
-  },
-  {
-    "question": "ServiceNow scenario: Policy emails the contact a public summary at Resolved, excluding internal notes. The correct contact receives it at Resolved, including internal notes. Which assessment fits?",
-    "choices": [
-      "Recipient/trigger pass; content fails",
-      "Correct recipient makes all checks pass",
-      "Resolved is the wrong trigger",
-      "Later portal cleanup fixes the email"
-    ],
-    "answer": 0
-  },
-  {
-    "question": "ServiceNow scenario: Chrome and Firefox are required. Express delivery requires justification; Standard does not. Tests cover Standard in both browsers and Express in Chrome. Which gap remains?",
-    "choices": [
-      "Repeat Chrome Standard",
-      "Check Firefox homepage only",
-      "Drop Firefox from scope",
-      "Test Firefox Express justification/submission"
-    ],
-    "answer": 3
-  },
-  {
-    "question": "ServiceNow scenario: An asset integration must convert cents to dollars. Source cost is 1250 cents. API success creates the correct asset but stores 1250 dollars. Which result fits?",
-    "choices": [
-      "Success proves full compliance",
-      "Creation passes; conversion fails",
-      "Only duplicate prevention fails",
-      "Unchanged numbers prove correct mapping"
-    ],
-    "answer": 1
-  },
-  {
-    "question": "ServiceNow scenario: An SLA counts two business hours, Monday-Friday 09:00-17:00, one time zone, no holidays/clock changes. It starts Friday 16:30 and pauses Monday 09:00-09:30 only. When are two counted hours used?",
-    "choices": [
-      "Monday 10:30",
-      "Friday 18:30",
-      "Monday 11:00",
-      "Monday 11:30"
-    ],
-    "answer": 2
-  },
-  {
-    "question": "ServiceNow scenario: Each three-row asset-import batch is atomic: any invalid row rejects it with zero changes. Two rows are valid; one is invalid. Correct that row, then retry the whole batch once. Initially no assets exist. Which counts comply?",
-    "choices": [
-      "First: 0; after retry: 3",
-      "First: 2; after retry: 5",
-      "First: 2; after retry: 2",
-      "First: 3; after retry: 0"
-    ],
-    "answer": 0
-  },
-  {
-    "question": "ServiceNow scenario: One entitlement allows one active device. Reassignment requires confirmed software removal from the old device; clearing its owner does not release it. Software remains on A after owner clearance. B requests installation. Which sequence complies?",
-    "choices": [
-      "Clear owner; install B; leave A installed",
-      "Create another entitlement record; install B",
-      "Install B; mark both installations compliant",
-      "Uninstall from A; confirm; reassign; install B"
-    ],
-    "answer": 3
-  },
-  {
-    "question": "ServiceNow scenario: An existing employee email service becomes unavailable. Which process primarily coordinates restoring the interrupted service?",
+    "question": "ServiceNow scenario: Employees browse a list of services they can request. Which area provides that list?",
     "choices": [
       "Problem Management",
-      "Incident Management",
-      "Request Management",
-      "Change Management"
+      "Change Management",
+      "Service Catalog",
+      "CMDB"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "ServiceNow scenario: A team tracks equipment ownership, purchase cost and eventual disposal. Which area primarily manages this asset lifecycle?",
+    "choices": [
+      "IT Asset Management",
+      "Customer Service Management",
+      "Service Level Management",
+      "HR Service Delivery"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "ServiceNow scenario: A catalog form creates an Incident directly in its target table. Which item type is intended for this pattern?",
+    "choices": [
+      "A knowledge article",
+      "A response SLA",
+      "An assignment group",
+      "A Record Producer"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "ServiceNow scenario: Policy forbids deployment before inventory receipt. An Ordered laptop has not been received; an API attempts Deployed. What should happen?",
+    "choices": [
+      "Reject the premature transition",
+      "Deploy; receipt can follow",
+      "Mark it received automatically",
+      "Accept if the UI is hidden"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "ServiceNow scenario: Policy saves authorized Description edits but ignores changes to an immutable Incident Number. An API sends both edits. Which saved result complies?",
+    "choices": [
+      "New Description; original Number",
+      "New Description; supplied Number",
+      "Original Description; supplied Number",
+      "Both Number values retained"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "ServiceNow scenario: A configured assignment rule runs only on Incident creation. Later, an agent manually reassigns the Incident and edits its description. Which result respects the trigger?",
+    "choices": [
+      "Restore the creation-time group",
+      "Preserve the manual reassignment",
+      "Clear the assignment group",
+      "Create another Incident"
     ],
     "answer": 1
   },
   {
-    "question": "ServiceNow scenario: Support repeatedly restores printing, but the same underlying fault returns. Which process primarily investigates that recurring cause?",
+    "question": "ServiceNow scenario: An HR assignment notification must go only to the new assignee. A case moves from Alex to Blair. Which recipient check complies?",
     "choices": [
+      "Alex only",
+      "Alex and Blair",
+      "Blair only",
+      "The requester only"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "ServiceNow scenario: Discovery must update a server's OS while preserving its application relationship. The OS updates correctly, but that relationship disappears. Which assessment fits?",
+    "choices": [
+      "Attribute fails; relationship passes",
+      "Both checks pass",
+      "Only duplicate prevention fails",
+      "Attribute passes; relationship fails"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "ServiceNow scenario: An upgrade changes catalog approvals. Policy blocks fulfillment until approval; Incident smoke passes. Which next check best targets the changed business risk?",
+    "choices": [
+      "Compare pending/approved requests and fulfillment tasks",
+      "Repeat Incident creation and compare ticket numbers",
+      "Compare catalog icons before and after upgrade",
+      "Repeat approved requests; skip pending requests"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "ServiceNow scenario: Three laptops are ordered; two are received, and one received laptop is deployed. Policy counts only received, undeployed laptops as available. Which totals comply?",
+    "choices": [
+      "Received 3; available 2; due 0",
+      "Received 2; available 1; due 1",
+      "Received 2; available 2; due 1",
+      "Received 1; available 1; due 2"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "ServiceNow scenario: Policy rejects invalid integration categories without creating an Incident and logs the error. A request returns 400 and is logged, but creates an Incident. Assessment?",
+    "choices": [
+      "All checks pass",
+      "Only the error log fails",
+      "Response/log pass; record prevention fails",
+      "Record creation makes 400 correct"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "ServiceNow scenario: Policy: creation at P2 starts 4h SLA; P1 cancels it and starts continuous 30min SLA. Downgrade keeps P1 timer without reattaching P2. Created 09:00(P2); changes 09:10(P1), 09:20(P2). At 09:30?",
+    "choices": [
+      "P1:10min; P2 active",
+      "P2:30min; P1 cancelled",
+      "P1:30min; P2 cancelled",
+      "P1:20min; P2 cancelled"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "ServiceNow scenario: CMDB updates match serial number. Omitted fields stay unchanged; explicit null clears an optional field. CI S has OS=Old, room=7. Update S sets OS=New; next sets room=null. Final state?",
+    "choices": [
+      "One S: New, null room",
+      "One S: Old, null room",
+      "Two S: one per update",
+      "One S: New, room 7"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "ServiceNow scenario: Policy: IT may complete only IT tasks; HR only HR tasks. Task updates are independent; a case closes after both tasks complete. Both are open. IT submits completion for both. Expected?",
+    "choices": [
+      "Both complete; case closed",
+      "IT complete; HR open; case open",
+      "Both open; case open",
+      "IT open; HR complete; case open"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "ServiceNow scenario: An established payroll service suddenly stops working. Which process primarily coordinates restoring that service?",
+    "choices": [
+      "Change Management",
       "Request Management",
       "Incident Management",
-      "Change Management",
       "Problem Management"
     ],
-    "answer": 3
+    "answer": 2
   },
   {
-    "question": "ServiceNow scenario: An employee requests a second monitor through an offered service; current equipment works. Which process primarily manages fulfillment?",
+    "question": "ServiceNow scenario: The same network fault returns after several temporary restorations. Which process primarily investigates its underlying cause?",
     "choices": [
-      "Request Management",
       "Problem Management",
+      "Request Management",
       "Incident Management",
-      "Change Management"
+      "Service Catalog"
     ],
     "answer": 0
   },
   {
-    "question": "ServiceNow scenario: This catalog workflow sets Rejected and creates no fulfillment task after approval refusal. An approver refuses a software request. What should happen?",
+    "question": "ServiceNow scenario: An employee orders an offered headset; no existing service is broken. Which process primarily manages fulfillment?",
     "choices": [
-      "Approved; create a task",
-      "Completed; decision counts as fulfillment",
-      "Rejected; create no task",
-      "Awaiting Approval; create a task"
-    ],
-    "answer": 2
-  },
-  {
-    "question": "ServiceNow scenario: An assignment rule chooses Campus Support only for Hardware AND Campus location; otherwise Service Desk. A Hardware Incident is at Remote. Which assignment complies?",
-    "choices": [
-      "Campus Support: category matches",
-      "Service Desk: location does not match",
-      "Unassigned: one condition matches",
-      "Campus Support: silently change location"
-    ],
-    "answer": 1
-  },
-  {
-    "question": "ServiceNow scenario: Configured conflicts require overlapping times AND the same CI. A uses X, 13:00-14:00; B uses X, 13:30-14:30; C uses Y, 13:30-14:30. Which pair must be flagged?",
-    "choices": [
-      "A and B only",
-      "A and C only",
-      "B and C only",
-      "All three pairs"
-    ],
-    "answer": 0
-  },
-  {
-    "question": "ServiceNow scenario: Policy requires assigned-group membership to read an Incident; Budget also requires Finance. G has group membership only; F has Finance only. Which access complies?",
-    "choices": [
-      "G reads Budget; F denied Budget only",
-      "G denied Incident; F reads Budget",
-      "Both read the entire Incident",
-      "G reads Incident, not Budget; F denied Incident"
+      "Incident Management",
+      "Change Management",
+      "Problem Management",
+      "Request Management"
     ],
     "answer": 3
   },
   {
-    "question": "ServiceNow scenario: Risk-version changes invalidate approval. Implementation requires current-risk approval AND Scheduled state. An approved change gets a new risk version but stays Scheduled; an API implementation attempt follows. Which path complies?",
+    "question": "ServiceNow scenario: Policy allows one current asset assignee and keeps assignment history. A device moves from Morgan to Riley. Which record complies?",
     "choices": [
-      "Keep old approval; implement while Scheduled",
-      "Invalidate; block; approve new risk; implement while Scheduled",
-      "Cycle Draft/Scheduled; reuse old approval",
-      "Implement; approve new risk afterward"
-    ],
-    "answer": 1
-  },
-  {
-    "question": "ServiceNow scenario: Only one external provisioning action is allowed per order key. Provisioning succeeds but its reply times out. Recovery must check external status first; confirmed success updates the existing RITM without reprovisioning. Which path complies?",
-    "choices": [
-      "Provision again; inspect for duplicates afterward",
-      "Create another RITM/key; provision again",
-      "Check original key; confirm success; update existing RITM",
-      "Permanently fail RITM without checking status"
+      "Both current; no history",
+      "Morgan current; Riley history",
+      "Riley current; Morgan history",
+      "Riley current; Morgan erased"
     ],
     "answer": 2
   },
   {
-    "question": "ServiceNow scenario: One Incident per alert key; updates require a version greater than stored. R v2 creates New; v6 sets Resolved; delayed v4 requests In Progress; v6 repeats. What remains?",
+    "question": "ServiceNow scenario: This catalog workflow marks a declined request Rejected and creates no fulfillment task. The approver declines it. Which outcome complies?",
     "choices": [
-      "One R, v6, Resolved",
-      "One R, v4, In Progress",
-      "Two R records at v6",
-      "Three R records: v2, v4, v6"
+      "Rejected; no task",
+      "Approved; task created",
+      "Completed; task created",
+      "Awaiting Approval; task created"
     ],
     "answer": 0
+  },
+  {
+    "question": "ServiceNow scenario: Integration policy converts cents to dollars. A successful API call creates the correct asset but stores 2450 cents as 2450 dollars. Assessment?",
+    "choices": [
+      "All checks pass",
+      "Creation passes; conversion fails",
+      "Only assignment fails",
+      "Unchanged number proves accuracy"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "ServiceNow scenario: Policy emails a public resolution summary to the case contact, excluding internal notes. At Resolved, the correct contact receives a summary containing internal notes. Assessment?",
+    "choices": [
+      "Correct contact makes all checks pass",
+      "Only the trigger fails",
+      "Later redaction repairs the sent message",
+      "Recipient/trigger pass; content fails"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "ServiceNow scenario: Policy: Incident read requires group membership; Budget also requires Finance. Ari has group only, Bo Finance only, Cy both. Which Budget/record access complies?",
+    "choices": [
+      "Ari:record only; Bo:none; Cy:Budget",
+      "Ari:Budget; Bo:record; Cy:Budget",
+      "Ari:none; Bo:Budget; Cy:record only",
+      "Ari:Budget; Bo:Budget; Cy:none"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "ServiceNow scenario: Policy invalidates approval when risk changes. Implementation requires current-risk approval and Scheduled state. An approved change's risk changes; state remains Scheduled. Which sequence complies?",
+    "choices": [
+      "Keep approval; implement; review later",
+      "Reschedule; reuse the previous approval",
+      "Invalidate; block; reapprove current risk; implement",
+      "Implement; obtain approval afterward"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "ServiceNow scenario: Policy: one Incident per alert key; accept only versions greater than stored. Key Z receives v3 New, v8 Resolved, delayed v5 In Progress, then v8 again. Final state?",
+    "choices": [
+      "One Z, v5, In Progress",
+      "One Z, v8, Resolved",
+      "Two Z records at v8",
+      "Three Z records: v3, v5, v8"
+    ],
+    "answer": 1
   }
 ]
