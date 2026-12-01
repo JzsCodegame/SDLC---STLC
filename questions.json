@@ -4399,5 +4399,705 @@
       "Three Z records: v3, v5, v8"
     ],
     "answer": 1
+  },
+  {
+    "question": "Playwright UI concept: which result meets the guided ticket requirement?",
+    "choices": [
+      "One new Open ticket remains findable after reload",
+      "The Create ticket button was clicked",
+      "The browser window opened successfully",
+      "The page contained any ticket title"
+    ],
+    "answer": 0,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/test-contract",
+    "explanation": "The requirement includes creation, state and persistence; completing an interaction alone does not establish those outcomes.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Playwright UI concept: where should guided-ui.spec.ts be saved from the practice-app root?",
+    "choices": [
+      "src/guided-ui.spec.ts",
+      "tests/playwright/guided-ui.spec.ts",
+      "cypress/e2e/guided-ui.spec.ts",
+      "workspace/guided-ui.spec.ts"
+    ],
+    "answer": 1,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/file-and-imports",
+    "explanation": "The existing Playwright configuration discovers specs inside tests/playwright; src contains application code and Cypress uses a separate folder.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Playwright UI concept: what does the page fixture provide?",
+    "choices": [
+      "A parsed HTTP response body",
+      "A reset backend database by itself",
+      "A browser page controlled by the test",
+      "A saved ticket ID for every test"
+    ],
+    "answer": 2,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/page-fixture",
+    "explanation": "The page fixture controls a browser tab. Backend state and application records require separate setup and explicit observations.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Playwright UI concept: page.goto(\"/\") uses which target?",
+    "choices": [
+      "The current Academy guide URL",
+      "The first URL stored in browser history",
+      "The folder containing the spec file",
+      "The baseURL in the selected test configuration"
+    ],
+    "answer": 3,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/navigation",
+    "explanation": "A relative navigation resolves against the configured application baseURL, not the filesystem location or teaching-page address.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Playwright UI scenario: a field has the label Your name. Which query best expresses that relationship?",
+    "choices": [
+      "page.getByLabel(\"Your name\")",
+      "page.getByText(\"Your name\")",
+      "page.locator(\"input\").first()",
+      "page.getByRole(\"button\", {name:\"Your name\"})"
+    ],
+    "answer": 0,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/locators",
+    "explanation": "getByLabel targets the associated form control. A text query may target the label itself, while position and the wrong role do not express this field contract.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Playwright UI scenario: the click completes, but saving may still be rendering. What should follow?",
+    "choices": [
+      "Treat completed click as the final proof",
+      "Assert the expected new ticket and count",
+      "Submit repeatedly until a card appears",
+      "Accept whichever count appears first"
+    ],
+    "answer": 1,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/actions",
+    "explanation": "Action completion and application correctness are different. Outcome assertions check that the intended business state actually became visible.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Playwright UI scenario: a card is visible but shows Resolved instead of required Open. Which check detects the wrong state?",
+    "choices": [
+      "await expect(ticket).toBeVisible()",
+      "await expect(page).toHaveTitle(/Help/)",
+      "await expect(ticket).toContainText(\"Open\")",
+      "await expect(ticket).toHaveCount(1)"
+    ],
+    "answer": 2,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/assertions",
+    "explanation": "Visibility and count can both be correct while status is wrong. A state-specific text assertion tests the required business value.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Playwright UI concept: how should the test wait for the total to become four?",
+    "choices": [
+      "Sleep five seconds, then accept any total",
+      "Repeat the Create ticket click four times",
+      "Read text once immediately after the click",
+      "Await a toHaveText(\"4\") assertion on the count locator"
+    ],
+    "answer": 3,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/waiting",
+    "explanation": "The awaited locator assertion retries the observation within a timeout. A fixed delay or repeated creation does not define the required readiness condition.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Playwright UI scenario: two cards share the new title. The requirement allows one. What should the test do?",
+    "choices": [
+      "Fail the uniqueness assertion before accepting either card",
+      "Use first() so the test can keep passing",
+      "Check Open on the entire page instead",
+      "Treat two visible matches as equivalent to one"
+    ],
+    "answer": 0,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/scope-and-lists",
+    "explanation": "toHaveCount(1) enforces uniqueness. Choosing one matching card would conceal a duplicate that violates the stated requirement.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Playwright UI scenario: an empty form is blocked before sending a request. What should its negative test verify?",
+    "choices": [
+      "A mandatory POST response despite the block",
+      "Validation messages and unchanged saved ticket count",
+      "Only that the Create ticket button exists",
+      "A new Open ticket with empty required fields"
+    ],
+    "answer": 1,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/forms",
+    "explanation": "Client-side validation may prevent network submission. Its oracle is the expected feedback and absence of an unintended saved record.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Playwright UI scenario: tests share one backend store. A fresh browser context is created for each. What remains necessary?",
+    "choices": [
+      "Nothing, because browser contexts clear server records",
+      "Only clearing the page URL before each test",
+      "Deliberate isolated backend setup and cleanup",
+      "Replacing meaningful assertions with screenshot capture"
+    ],
+    "answer": 2,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/isolation",
+    "explanation": "A browser context isolates browser storage, not shared server records. Independent server data prevents resets and writes from interfering across tests.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Playwright UI concept: the normal headed test finishes and its browser closes. What should the learner check next?",
+    "choices": [
+      "Whether a forced browser reopen changes the result",
+      "Whether the Academy homepage has a new score",
+      "Whether all application features must now be defect-free",
+      "The terminal pass/fail result and returned prompt"
+    ],
+    "answer": 3,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/run-and-result",
+    "explanation": "Normal execution can close the test browser automatically. The terminal result reports the saved scenario; no public score submission is required.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Playwright UI scenario: creation shows four tickets. After reload, search shows two matching cards; only one is Open. What satisfies the requirement?",
+    "choices": [
+      "Fail: persistence of one card does not excuse duplicate search results",
+      "Pass because one matching card is Open",
+      "Pass because creation initially showed four",
+      "Skip the count and assert the first card is visible"
+    ],
+    "answer": 0,
+    "topic": "Playwright",
+    "conceptId": "playwright-ui/scope-and-lists",
+    "explanation": "The requirement combines persistence, uniqueness and state. Evidence for one part cannot substitute for the failing search-result cardinality.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Playwright API concept: which evidence checks both response outcome and business data?",
+    "choices": [
+      "HTTP status alone for every operation",
+      "Expected status plus required JSON field values",
+      "Any nonempty response body alone",
+      "The request URL appearing in the test name"
+    ],
+    "answer": 1,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/request-response",
+    "explanation": "Status and returned fields describe different contract obligations. Both must match the operation and its expected business outcome.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Playwright API concept: which fixture sends direct HTTP calls without a page visit?",
+    "choices": [
+      "page",
+      "locator",
+      "request",
+      "browser screenshot"
+    ],
+    "answer": 2,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/request-fixture",
+    "explanation": "The request fixture supplies APIRequestContext operations; an API-only test need not navigate a browser page.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Playwright API scenario: POST uses one server, but GET uses another data store. What is the main problem?",
+    "choices": [
+      "GET cannot return JSON after POST",
+      "The server-generated ID becomes a locator",
+      "Playwright automatically merges both stores",
+      "The sequence no longer verifies one coherent created resource"
+    ],
+    "answer": 3,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/base-url",
+    "explanation": "Stateful checks must target the same intended environment. Otherwise a later read cannot establish what happened to the created record.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Playwright API concept: request.get returns a response. Which operation obtains its parsed JSON body?",
+    "choices": [
+      "await response.json()",
+      "response.status()",
+      "await response.textContent()",
+      "page.getByTestId(\"response\")"
+    ],
+    "answer": 0,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/get-and-json",
+    "explanation": "json() parses the HTTP response body asynchronously. status() returns the status code; page DOM methods do not parse an APIResponse.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Playwright API scenario: POST returns 201 and a generated ticket ID. Which ID should later GET and PATCH use?",
+    "choices": [
+      "The first ID from an unrelated list",
+      "The ID returned by that POST",
+      "A guessed next sequential ID",
+      "The title string in place of an ID"
+    ],
+    "answer": 1,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/post-and-created-record",
+    "explanation": "The returned identifier correlates dependent requests with the exact record this scenario created, regardless of list order or ID generation.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Playwright API scenario: PATCH legitimately changes status and updatedAt. Which assertion is appropriate for this requirement?",
+    "choices": [
+      "Deep equality with the entire pre-update record",
+      "Any 200 response, ignoring identity and state",
+      "Same ID and required new status, without requiring the old timestamp",
+      "A new ID for the updated existing ticket"
+    ],
+    "answer": 2,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/patch-and-state",
+    "explanation": "The intended mutation changes fields. Verify identity and required updated values rather than incorrectly requiring every old field to remain unchanged.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Playwright API scenario: a response is 201 but its ticket status is Resolved; this creation contract requires Open. What result is correct?",
+    "choices": [
+      "Pass because 201 overrides all body requirements",
+      "Pass because Resolved is valid for later updates",
+      "Retry POST until a different record appears",
+      "Fail the state assertion despite the successful creation code"
+    ],
+    "answer": 3,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/status-and-body",
+    "explanation": "Creation status and initial business state are independent obligations. A permitted update value does not make it a permitted creation state.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Playwright API concept: the test intentionally sends status unknown. Which response matches this fixture contract?",
+    "choices": [
+      "400 with a relevant validation error",
+      "201 with a new ticket",
+      "200 with unknown saved as status",
+      "404 saying the known ID is missing"
+    ],
+    "answer": 0,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/invalid-input",
+    "explanation": "The known ticket exists, but the update value is invalid. The API must reject it with its validation contract rather than create or hide a resource.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Playwright API concept: which case is distinct from invalid input on an existing ticket?",
+    "choices": [
+      "PATCH known ID with an invalid status returning 400",
+      "GET for a deliberately absent ID returning 404",
+      "POST valid fields returning 201",
+      "GET existing ID returning 200"
+    ],
+    "answer": 1,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/missing-record",
+    "explanation": "Missing identity and invalid field values are different conditions and deserve separate expected responses.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Playwright API scenario: lab reset returns 404 during setup. What should the lesson test do?",
+    "choices": [
+      "Continue with unknown records to avoid interruption",
+      "Enable reset on a shared production service",
+      "Fail setup and verify the intended isolated configuration",
+      "Change the expected seed length to the current count"
+    ],
+    "answer": 2,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/data-isolation",
+    "explanation": "A failed precondition means the known seed has not been established. Continuing or broadening reset access would invalidate or endanger the test.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Playwright API scenario: valid PATCH saves Resolved. Invalid PATCH returns 400. A fresh GET then shows Unknown. The requirement forbids writes on rejection. What follows?",
+    "choices": [
+      "Pass because the invalid PATCH returned 400",
+      "Pass because an earlier PATCH saved Resolved",
+      "Ignore the GET because it followed an expected error",
+      "Fail: the error response was correct but persistence was corrupted"
+    ],
+    "answer": 3,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/ui-api-correlation",
+    "explanation": "The scenario combines a valid starting state, rejected mutation and a read-after-rejection invariant. Correct error signaling does not excuse an unintended saved-state change.",
+    "difficulty": "super-advanced"
+  },
+  {
+    "question": "Playwright API concept: the API-only spec passes without opening a Help Desk page. What can be concluded?",
+    "choices": [
+      "Its selected service assertions passed; UI rendering remains untested",
+      "The UI must render every returned field correctly",
+      "The test did not run because no page appeared",
+      "The browser has automatically verified accessibility"
+    ],
+    "answer": 0,
+    "topic": "Playwright",
+    "conceptId": "playwright-api/run-and-result",
+    "explanation": "Direct HTTP tests do not require a page. Their passing evidence is limited to the requests and assertions they executed.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cypress UI concept: which checkpoint satisfies the guided form scenario?",
+    "choices": [
+      "One created Open ticket survives reload and search",
+      "The command log contains a click",
+      "The browser runner is visible",
+      "Any seed ticket contains Open"
+    ],
+    "answer": 0,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/test-contract",
+    "explanation": "The guided requirement is about a specific new persisted ticket, not merely a recorded action or unrelated visible content.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Cypress UI concept: where should guided-ui.cy.ts be saved from practice-app?",
+    "choices": [
+      "tests/playwright/guided-ui.cy.ts",
+      "cypress/e2e/guided-ui.cy.ts",
+      "src/guided-ui.cy.ts",
+      "workspace/guided-ui.cy.ts"
+    ],
+    "answer": 1,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/file-and-types",
+    "explanation": "The Cypress project discovers .cy.ts specs inside cypress/e2e, with its separate Cypress type configuration.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Cypress UI concept: which construct contains one test scenario?",
+    "choices": [
+      "describe(...) alone",
+      "beforeEach(...) alone",
+      "it(...)",
+      "afterEach(...) alone"
+    ],
+    "answer": 2,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/describe-it-hooks",
+    "explanation": "it defines a test. describe groups tests, while hooks prepare or restore their environment.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Cypress UI concept: how should a test inspect the body returned by cy.request?",
+    "choices": [
+      "Read cy.request(...).body immediately as a plain value",
+      "Add await to every cy command",
+      "Read the response from a DOM label",
+      "Use a then callback receiving the yielded response"
+    ],
+    "answer": 3,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/command-queue",
+    "explanation": "Cypress schedules commands and yields results through the chain. The response is available to the supported callback, not as an immediate JSON return value.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cypress UI concept: cy.visit(\"/\") resolves using what setting?",
+    "choices": [
+      "The project configured baseUrl",
+      "The file parent directory",
+      "The Academy guide current URL",
+      "The first record stored URL"
+    ],
+    "answer": 0,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/visit-and-query",
+    "explanation": "The project baseUrl identifies the application target for a relative page visit. The teaching page and filesystem are separate contexts.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Cypress UI scenario: one click completes but no new ticket appears. What should determine pass or fail?",
+    "choices": [
+      "The click command finishing successfully",
+      "Assertions for the expected response and visible new ticket",
+      "A second click added until any card appears",
+      "The presence of an unrelated Open seed ticket"
+    ],
+    "answer": 1,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/actions",
+    "explanation": "An action alone is not a saved business outcome. The scenario checks the real creation response and the resulting specific UI state.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cypress UI concept: the ticket-count should assertion retries. What is repeated?",
+    "choices": [
+      "The preceding form submission click",
+      "Every command in beforeEach",
+      "The linked DOM query and assertion",
+      "The entire application installation"
+    ],
+    "answer": 2,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/retrying-assertions",
+    "explanation": "Cypress retry-ability rechecks linked queries/assertions within bounds; it does not resubmit an action whenever a later assertion is not ready.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cypress UI scenario: two search results share the expected title. How should the one-result requirement be enforced?",
+    "choices": [
+      "Choose first() and ignore the second result",
+      "Check Open somewhere in the document",
+      "Accept any nonempty collection",
+      "Require the collection length to equal one"
+    ],
+    "answer": 3,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/scope-and-lists",
+    "explanation": "An explicit collection-length assertion tests uniqueness. Arbitrarily choosing a match can hide a duplicate or wrong result.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Cypress UI scenario: browser validation prevents an empty form POST. What should the test check?",
+    "choices": [
+      "Validation feedback and no increase in saved records",
+      "A required intercepted 201 response",
+      "A created record with empty required values",
+      "Only the form CSS class"
+    ],
+    "answer": 0,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/forms",
+    "explanation": "A correctly blocked form may produce no network request. Check visible rejection and absence of unintended persistence.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cypress UI concept: when should the createTicket intercept be registered?",
+    "choices": [
+      "After waiting for the POST to finish",
+      "Before the click that triggers the POST",
+      "Only after checking the new ticket card",
+      "After the browser is closed"
+    ],
+    "answer": 1,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/intercept-and-wait",
+    "explanation": "The observer must exist before the event can happen. Registering afterward can miss a fast request and leave the alias wait without its intended event.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cypress UI scenario: browser storage is cleared between tests. What about API server records?",
+    "choices": [
+      "They are necessarily erased by browser cleanup",
+      "They become fixtures without any reset",
+      "They still need deliberate isolated setup and cleanup",
+      "They are copied into the spec automatically"
+    ],
+    "answer": 2,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/isolation",
+    "explanation": "Browser-state isolation does not reset server-side storage. The guided hooks target a dedicated test server for that separate responsibility.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Cypress UI concept: the dedicated guided run reports one passing test and returns to the terminal prompt. What should the learner do next?",
+    "choices": [
+      "Press Ctrl+C to finish the already-completed run",
+      "Start another copy before reading its result",
+      "Assume every application workflow has passed",
+      "Read the result, then choose the next saved lesson"
+    ],
+    "answer": 3,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/run-and-result",
+    "explanation": "The dedicated guided runner completes normally after its test result. A returned prompt allows another saved lesson; one pass does not establish all application behavior.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Cypress UI scenario: an intercept stubs a 201 creation response. The card displays correctly, but no real server write occurs. What has been shown?",
+    "choices": [
+      "UI handling of the supplied response, not real persistence",
+      "End-to-end saving to the real backend",
+      "The real API field validation",
+      "Successful database recovery after failure"
+    ],
+    "answer": 0,
+    "topic": "Cypress",
+    "conceptId": "cypress-ui/intercept-and-wait",
+    "explanation": "A stub supplies controlled data and removes real service behavior from that evidence. Separate real API reads establish persistence.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Cypress API concept: what should a service check compare?",
+    "choices": [
+      "The status code alone in every case",
+      "Expected HTTP status and required response fields",
+      "Only whether the body is nonempty",
+      "Only whether the command log is green"
+    ],
+    "answer": 1,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/request-response",
+    "explanation": "The service contract includes operation outcome and business data. Both need meaningful assertions.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Cypress API concept: which command sends a direct HTTP request without a page visit?",
+    "choices": [
+      "cy.get(...)",
+      "cy.visit(...)",
+      "cy.request(...)",
+      "cy.contains(...)"
+    ],
+    "answer": 2,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/cy-request",
+    "explanation": "cy.request directly exercises a service endpoint. DOM queries and navigation observe different boundaries.",
+    "difficulty": "beginner"
+  },
+  {
+    "question": "Cypress API concept: expect inside then checks a response. Does it automatically fetch a new response until correct?",
+    "choices": [
+      "Yes; then always retries the HTTP operation",
+      "Yes; it repeats every prior POST automatically",
+      "Only if the response contains an ID",
+      "No; it checks the response yielded to that callback"
+    ],
+    "answer": 3,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/response-chain",
+    "explanation": "then is not a retrying DOM query. A fresh request must be issued explicitly when later server state needs observation.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cypress API concept: the list response contains {tickets:[...]}. Which value is the list?",
+    "choices": [
+      "response.body.tickets",
+      "response.body.ticket",
+      "response.status.tickets",
+      "cy.get(\"tickets\")"
+    ],
+    "answer": 0,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/get-and-json",
+    "explanation": "The API response body contains the tickets array. Singular ticket belongs to individual-record responses, and DOM selectors do not read HTTP JSON.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cypress API scenario: POST returns a generated ticket ID. How should a dependent PATCH choose its target?",
+    "choices": [
+      "Guess the next sequential ticket number",
+      "Use body.ticket.id from that creation response",
+      "Choose whichever ticket the list returns first",
+      "Use the description text as a URL ID"
+    ],
+    "answer": 1,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/post-and-created-record",
+    "explanation": "The returned ID correlates subsequent requests with the exact created resource and avoids ordering assumptions.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cypress API scenario: a valid PATCH updates status and timestamp. Which check matches the intended change?",
+    "choices": [
+      "Full equality with every pre-update field",
+      "Any truthy body regardless of ID",
+      "Same ID and required status Resolved",
+      "A newly generated ID replacing the old one"
+    ],
+    "answer": 2,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/patch-and-state",
+    "explanation": "A partial update preserves identity while changing permitted fields. Requiring the old timestamp or ignoring identity would be incorrect.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Cypress API concept: why set failOnStatusCode:false for an expected 404?",
+    "choices": [
+      "To make every returned status pass automatically",
+      "To turn GET into browser interception",
+      "To force creation of the missing record",
+      "To inspect it and assert the exact expected error"
+    ],
+    "answer": 3,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/status-and-body",
+    "explanation": "The option permits response inspection instead of automatic non-success failure. Explicit status/body assertions remain necessary and can still fail.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cypress API scenario: a valid update saves Resolved. An invalid update returns 400, then GET shows Unknown. Rejection must leave data unchanged. What result is justified?",
+    "choices": [
+      "Fail because the rejected operation changed saved state",
+      "Pass because the error status was 400",
+      "Pass because Resolved existed before rejection",
+      "Skip the read because errors cannot have side effects"
+    ],
+    "answer": 0,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/expected-errors",
+    "explanation": "The sequence checks a state invariant across accepted and rejected operations. A fresh read exposes corruption that a response-only check would miss.",
+    "difficulty": "super-advanced"
+  },
+  {
+    "question": "Cypress API scenario: an intercept stubs browser GET /api/tickets. What will a separate cy.request to that endpoint exercise?",
+    "choices": [
+      "The intercept static response automatically",
+      "The real server, not that browser intercept stub",
+      "Only the currently rendered DOM list",
+      "A local variable with no HTTP operation"
+    ],
+    "answer": 1,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/request-vs-intercept",
+    "explanation": "cy.request uses a direct HTTP path rather than browser interception. A browser stub must not be reported as evidence for the real server response.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Cypress API scenario: reset is unavailable on the selected target. What is the correct response?",
+    "choices": [
+      "Continue and adjust expected counts to unknown data",
+      "Enable reset on a shared production server",
+      "Fail setup and verify the intended isolated configuration",
+      "Clear cookies and assume API records vanished"
+    ],
+    "answer": 2,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/data-isolation",
+    "explanation": "Failed setup cannot establish a known seed. Do not silently adopt unknown records or broaden destructive reset access.",
+    "difficulty": "advanced"
+  },
+  {
+    "question": "Cypress API scenario: the created ID is known, but the first list entry belongs to another ticket. Which record should be checked?",
+    "choices": [
+      "Check the first entry because ordering is guaranteed",
+      "Accept any Open ticket in the list",
+      "Replace the expected title with the first entry title",
+      "GET the created ID and assert that record"
+    ],
+    "answer": 3,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/ui-api-correlation",
+    "explanation": "The created ID provides direct correlation. An arbitrary list position may refer to another resource and produce misleading evidence.",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Cypress API concept: an API-only spec passes with no Help Desk page displayed. What remains unverified?",
+    "choices": [
+      "User-facing rendering and interactions",
+      "Whether the selected API assertions ran",
+      "Whether HTTP can return JSON",
+      "Whether the spec has a registered test"
+    ],
+    "answer": 0,
+    "topic": "Cypress",
+    "conceptId": "cypress-api/run-and-result",
+    "explanation": "A direct API test can pass without visiting a page. It leaves UI behavior to separate browser scenarios.",
+    "difficulty": "medium"
   }
 ]
