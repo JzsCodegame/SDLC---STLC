@@ -1,2 +1,7 @@
 import {renderLatestClass} from './class-catalog.js';renderLatestClass();
-window.addEventListener('academy-topic-ready',event=>{const {topic,concept}=event.detail;if(!/^[a-z0-9-]+\/[a-z0-9-]+$/.test(concept||''))return;const section=document.querySelector('#topic-lesson');if(!section)return;section.replaceChildren();const title=document.createElement('h3');title.textContent=topic+' lessons';const description=document.createElement('p');description.textContent='Study 25 matched concepts. Each review card opens its exact lesson; return here when you are ready for the quiz.';const link=document.createElement('a');link.href='topic-lessons.html?returnTopic='+encodeURIComponent(topic)+'#'+concept;link.textContent='Open '+topic+' lessons →';section.append(title,description,link);});
+window.addEventListener('academy-topic-ready',event=>{
+ const {topic,concept}=event.detail;if(!/^[a-z0-9-]+\/[a-z0-9-]+$/.test(concept||''))return;const section=document.querySelector('#topic-lesson');if(!section)return;section.replaceChildren();
+ const title=document.createElement('h3');title.textContent=topic+' learning path';const description=document.createElement('p');description.textContent='Start with the Lesson overview, explore the Concepts, then review the 25 matching questions before taking the quiz.';
+ const overview=document.createElement('a');overview.href='topic-lessons.html?view=lesson&topic='+encodeURIComponent(topic);overview.textContent='1 · Read the Lesson overview →';
+ const concepts=document.createElement('a');concepts.href='topic-lessons.html?view=concept&returnTopic='+encodeURIComponent(topic)+'#'+concept;concepts.textContent='2 · Explore '+topic+' Concepts →';concepts.style.display='block';section.append(title,description,overview,concepts);
+});
