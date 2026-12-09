@@ -1030,6 +1030,16 @@ function renderCurrentFlashcard() {
   answer.appendChild(answerLine);
   answer.appendChild(explanation);
   flashcardCard.appendChild(answer);
+  // Public reviews hand off to enrolled feedback; no feedback data is public.
+  if(currentFlashcardTopic==='Playwright'){
+    const feedback=document.createElement('section');feedback.className='flashcard-answer';feedback.setAttribute('aria-label','Share your feedback');
+    const title=document.createElement('h4');title.textContent='Share your feedback';
+    const privacy=document.createElement('p');privacy.textContent='Sign in to the Academy to share Helpful, Not helpful or a comment privately with your instructor.';
+    const link=document.createElement('a');link.textContent='Sign in to share feedback →';
+    const destination=new URL('https://lab.kfk-786.com/academy/index.html');destination.searchParams.set('topic','Playwright');destination.searchParams.set('studyItem','q-'+question.__studyId);destination.searchParams.set('returnBank',topicBankIds.get(currentFlashcardTopic));destination.hash='study-guide';link.href=destination.href;
+    feedback.append(title,privacy,link);flashcardCard.append(feedback);
+  }
+
   const metadata=questionLinks.get(question.__studyId);
   if(metadata){const lesson=document.createElement('a');lesson.className='study-lesson-link';lesson.textContent='Open this exact lesson concept →';const url=new URL('topic-lessons.html',location.href);url.searchParams.set('returnTopic',currentFlashcardTopic);url.searchParams.set('studyItem',metadata.id);url.searchParams.set('returnBank',topicBankIds.get(currentFlashcardTopic));url.hash=metadata.concept;lesson.href=url.href;flashcardCard.append(lesson);}
 
