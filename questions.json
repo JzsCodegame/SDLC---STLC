@@ -4920,216 +4920,216 @@
     "difficulty": "medium"
   },
   {
-    "question": "SDLC: A library wants to reduce the time visitors spend finding an available book. Before choosing features, what should the team learn first?",
+    "question": "SDLC: A repair shop wants staff to spend less time finding which jobs are ready for pickup. Interviews show that job status is scattered across separate notes. Which proposed feature most directly addresses that need?",
     "choices": [
-      "Which programming language has the newest release",
-      "How visitors search now and where they get stuck",
-      "Which screen color the developers prefer",
-      "How many servers another library owns"
+      "A monthly report showing total repair income",
+      "A page listing standard repair prices",
+      "A shared list showing the current status of each repair job",
+      "A calendar showing staff shift times"
     ],
-    "answer": 1,
+    "answer": 2,
     "conceptId": "sdlc/purpose"
   },
   {
-    "question": "SDLC: A club has one developer and five days for a website change. The developer works on one feature at a time. Booking needs four days; a separate photo gallery needs three. These estimates include all work, and no extra time or people are available. Which plan is feasible?",
+    "question": "SDLC: A team plans a Thursday release. The change must pass a delivery check, but the required test service is unavailable until Friday. No substitute is available. What should planning address before committing to Thursday?",
     "choices": [
-      "Promise both features within five days",
-      "Promise both and decide the scope after coding",
-      "Promise the gallery and describe booking as finished",
-      "Commit to booking and leave the gallery for a later change"
+      "Revise the release plan so the required delivery check can happen before release",
+      "Count finishing the code as completion of the required delivery check",
+      "Keep Thursday and remove the delivery check without agreement",
+      "Mark the unavailable service as tested because it worked on another project"
     ],
-    "answer": 3,
+    "answer": 0,
     "conceptId": "sdlc/planning"
   },
   {
-    "question": "SDLC: A team replaces “the order export looks right” with a testable requirement. Which version gives a specific input and expected result?",
+    "question": "SDLC: A workshop has six seats and five confirmed bookings. The agreed rule says a valid cancellation removes one booking and makes its seat available again. After one valid cancellation, which result should a test expect?",
     "choices": [
-      "With four Ready orders and two Draft orders, export contains the four Ready orders and no Draft orders",
-      "With some orders present, export produces a useful file",
-      "With four Ready orders and two Draft orders, export runs successfully",
-      "With orders present, export matches what the current program produces"
+      "Five confirmed bookings and one available seat",
+      "Four confirmed bookings and two available seats",
+      "Four confirmed bookings and one available seat",
+      "Six confirmed bookings and no available seats"
     ],
-    "answer": 0,
+    "answer": 1,
     "conceptId": "requirements/rule"
   },
   {
-    "question": "SDLC: In a fictional service, an invitation link expires 20 minutes after it is sent. No other restriction applies. Which acceptance check matches this rule?",
+    "question": "SDLC: Only applications marked Submitted and containing the required document may enter review. A batch has three Submitted applications with the document, two Submitted without it, and one Draft with it. How many should enter review?",
     "choices": [
-      "Open the link after 21 minutes and expect it to remain usable",
-      "Open the link after 19 minutes and expect an expired-link message",
-      "Open the link after 21 minutes and expect access to be blocked as expired",
-      "Open the link after 21 minutes and expect expiry to start with that first use"
+      "Six, because all are applications",
+      "Five, because all Submitted applications qualify",
+      "Four, because every application with the document qualifies",
+      "Three, because only that group meets both conditions"
     ],
-    "answer": 2,
+    "answer": 3,
     "conceptId": "requirements/acceptance"
   },
   {
-    "question": "SDLC: A pickup app must show the same collection status in the customer screen and the staff screen. Before coding, which design detail most directly supports that requirement?",
+    "question": "SDLC: An expense form must show Saved only after the server confirms that saving succeeded. Before coding, which design decision most directly supports that requirement?",
     "choices": [
-      "The final release announcement and its publication date",
-      "How both screens obtain and update the same collection-status data",
-      "The number of developers assigned to the next project",
-      "The test results from an unrelated completed feature"
+      "Show Saved as soon as the user presses the button",
+      "Treat every server reply, including an error, as successful saving",
+      "Define how success and failure replies control whether Saved appears",
+      "Show Saved whenever the form contains any text"
     ],
-    "answer": 1,
+    "answer": 2,
     "conceptId": "sdlc/design"
   },
   {
-    "question": "SDLC: An agreed design requires a delivery date before an order can be saved. The new code saves orders without a date. What should the developer do before calling the implementation complete?",
+    "question": "SDLC: An agreed design allows a refund only if the order is paid and has not already been refunded. Which pair of developer checks tests an allowed case and a blocked case against that design?",
     "choices": [
-      "Change the design to match whatever the code currently does",
-      "Call the work complete because the code compiles",
-      "Wait for a customer to report a missing date after release",
-      "Update the code to enforce the agreed rule and check that behavior"
+      "Allow an unpaid order; block a paid order already refunded",
+      "Allow a paid order not yet refunded; block a paid order already refunded",
+      "Block a paid order not yet refunded; allow a paid order already refunded",
+      "Allow a paid order not yet refunded; allow a paid order already refunded"
     ],
-    "answer": 3,
+    "answer": 1,
     "conceptId": "sdlc/development"
   },
   {
-    "question": "SDLC: A booking rule allows at most two open reservations per account. An account already has two, but a test creates a third successfully. What finding is supported?",
+    "question": "SDLC: A form must allow saving a draft without an address but block final submission until an address is supplied. A test already confirms that an address-free draft saves. Which check most directly covers the untested restriction?",
     "choices": [
-      "A defect: the software allowed more open reservations than the rule permits",
-      "A pass: successful saving always satisfies the booking rule",
-      "A missing requirement: the maximum has not been stated",
-      "A deployment failure: the evidence proves the wrong version was released"
+      "Try final submission without an address and expect it to be blocked",
+      "Save another address-free draft and expect success",
+      "Try final submission without an address and expect success",
+      "Save a draft with an address and expect success"
     ],
     "answer": 0,
     "conceptId": "sdlc/testing"
   },
   {
-    "question": "SDLC: Version 4 passes local checks, but the intended staging environment still shows version 3. What is needed before the team can say version 4 is deployed to staging?",
+    "question": "SDLC: A release checklist requires version 8 in staging to use the staging data service. Staging shows the version-8 label, but requests still go to the production data service. What is needed before this deployment meets the checklist?",
     "choices": [
-      "Run the same local checks again without publishing anything",
-      "Rename the local version-3 folder as version 4",
-      "Publish the tested version 4 to staging and verify it there",
-      "Record the local pass as proof that staging already has version 4"
+      "Accept the deployment because the version label is correct",
+      "Repeat local checks without checking staging again",
+      "Check that the production service is healthy and leave the staging connection unchanged",
+      "Correct the service configuration and verify the required behavior in staging"
     ],
-    "answer": 2,
+    "answer": 3,
     "conceptId": "sdlc/deployment"
   },
   {
-    "question": "SDLC: A released timetable app stops saving after a supported browser updates. The save rule has not changed. Which response fits maintenance work?",
+    "question": "SDLC: A released booking app correctly follows the original weekday-only rule. The organization now approves Saturday bookings too. Which response fits maintaining the released app for this changed need?",
     "choices": [
-      "Declare the app finished because the original release passed",
-      "Investigate the reported failure, correct it, and verify saving and affected behavior",
-      "Change the save rule so that losing the timetable becomes acceptable",
-      "Remove the report because browser changes occur after deployment"
+      "Run only the existing weekday checks and leave the booking behavior unchanged",
+      "Update the booking behavior and check both Saturday and existing weekday bookings",
+      "Treat the new request as proof that every previous booking was defective",
+      "Change the release notes to promise Saturday bookings without changing or checking behavior"
     ],
     "answer": 1,
     "conceptId": "sdlc/maintenance"
   },
   {
-    "question": "SDLC: A team wants to prevent contradictory requirements before developers start coding. Which action most directly improves its quality-assurance process?",
+    "question": "SDLC: Across three releases, users receive unclear error messages because design reviews check only successful outcomes. Which process change most directly helps prevent this repeated gap?",
     "choices": [
-      "Use a shared review checklist to compare requirements and resolve contradictions",
-      "Wait until release and count the customer complaints",
-      "Run the finished program once after all coding is complete",
-      "Treat each developer’s preferred interpretation as a separate approved rule"
+      "Wait for more complaints before reviewing any failure behavior",
+      "Count each release as complete whenever its main screen opens",
+      "Add failure outcomes and their messages to design review before coding",
+      "Repeat the same success-only review more often"
     ],
-    "answer": 0,
+    "answer": 2,
     "conceptId": "sdlc/quality"
   },
   {
-    "question": "SDLC: A team has written requirements, but no application code exists yet. Which test-related activity can begin now?",
+    "question": "SDLC: While developers implement a feature, a review finds that two approved rules contradict each other. Which response fits the way lifecycle activities connect?",
     "choices": [
-      "Measure the new application’s actual response time under load",
-      "Execute the new application’s save feature",
-      "Confirm the new application’s actual production uptime",
-      "Review requirements for clear conditions and expected results"
+      "Resolve the requirements with stakeholders, then update affected design, code, and checks",
+      "Continue with both interpretations and let users choose after release",
+      "Finish the current code and treat it as the final authority on the rules",
+      "Wait for maintenance because requirements can never be revisited during development"
     ],
-    "answer": 3,
+    "answer": 0,
     "conceptId": "sdlc/lifecycle"
   },
   {
-    "question": "SDLC: A document service should accept PDF files up to four megabytes. A three-megabyte PDF was wrongly rejected. A fix is ready. Which check most directly confirms that specific fix?",
+    "question": "SDLC: Checkout must create one order when Submit is clicked twice before the first save finishes. A defect created two orders in that sequence. A fix is ready. Which check most directly confirms that specific fix?",
     "choices": [
-      "Try a different feature that lists existing documents",
-      "Try a one-megabyte image file with a different format rule",
-      "Repeat the three-megabyte PDF upload under the original failing conditions",
-      "Check whether an unrelated page still opens"
+      "Click Submit once and check that one order is created",
+      "Wait for one save to finish, then start a separate order",
+      "Open the checkout page and check that its title is visible",
+      "Repeat the two clicks before saving finishes and verify that exactly one order is created"
     ],
-    "answer": 2,
+    "answer": 3,
     "conceptId": "regression/confirmation"
   },
   {
-    "question": "SDLC: A new parcel-tracking view passes its checks. In the same test environment, an existing Cancel Parcel check passes on the old build but fails on the changed build. What does that finding call for?",
+    "question": "SDLC: An update changes the format used to store addresses. Existing customers must still be able to open addresses saved before the update. Checks using newly created addresses pass. Which regression check adds the missing coverage?",
     "choices": [
-      "Treat the new tracking passes as proof that cancellation still works",
-      "Investigate a possible unwanted effect of the change on existing cancellation behavior",
-      "Assume cancellation was removed from the requirements",
-      "Conclude that every existing feature has failed"
+      "Create more addresses using only the new format",
+      "Check only that the page displays the new version number",
+      "Open addresses saved before the update and verify their address details",
+      "Delete the old address records before running the same new-address checks"
     ],
-    "answer": 1,
+    "answer": 2,
     "conceptId": "regression/definition"
   },
   {
-    "question": "SDLC: Two changed features are equally likely to fail. One error could charge a customer the wrong amount; the other could misalign a decorative border. There is time for one check first. Which choice follows the stated risk information?",
+    "question": "SDLC: A changed permission rule controls who can delete records. There is time for one test plan first. Which plan gives the strongest evidence about this risk?",
     "choices": [
-      "Check the border first because visible changes always have greater impact",
-      "Choose whichever check creates more individual test results",
-      "Give both equal priority because likelihood is equal",
-      "Check the charge calculation first because its possible harm is greater"
+      "Open the records page 40 times and check only that it loads",
+      "Check that an allowed user can delete and a blocked user cannot, verifying the records afterward",
+      "Check 60 screenshots of the page header without attempting deletion",
+      "Log in repeatedly without checking any deletion outcome"
     ],
-    "answer": 3,
+    "answer": 1,
     "conceptId": "regression/risk"
   },
   {
-    "question": "SDLC: A changed score rule must display and save the calculated percentage. For 18 correct answers out of 20, calculation and display both show 90%, but the saved record contains 80%. Which defect do these results support?",
+    "question": "SDLC: A field accepts whole-number ages from 18 through 65, including both endpoints. Age 30 already passes. Which set adds checks at both allowed endpoints and just outside them?",
     "choices": [
-      "The saved score does not match the required calculated percentage",
-      "The screen displays a different value from the calculation",
-      "The calculation of 18 out of 20 is wrong",
-      "Topic selection prevents every submission"
-    ],
-    "answer": 0,
-    "conceptId": "regression/impact"
-  },
-  {
-    "question": "SDLC: A DevOps team uses automation to release small changes and gather feedback quickly. How should it treat requirements, design, and testing?",
-    "choices": [
-      "As work needed only when the team adopts containers",
-      "As activities replaced entirely by automation",
-      "As lifecycle activities that still need to happen",
-      "As work postponed until all releases have ended"
-    ],
-    "answer": 2,
-    "conceptId": "sdlc/devops"
-  },
-  {
-    "question": "SDLC: An approval requirement omits who is allowed to approve, and no other rule supplies that information. Which requirement problem is present?",
-    "choices": [
-      "It is incomplete",
-      "It repeats an existing requirement",
-      "It has failed a measured performance target",
-      "It uses an uncontrolled release identifier"
+      "17, 18, 65, and 66",
+      "18, 19, 64, and 65",
+      "16, 17, 66, and 67",
+      "30, 31, 32, and 33"
     ],
     "answer": 0,
     "conceptId": "requirements/boundaries"
   },
   {
-    "question": "SDLC: An export seldom fails, but one failure could destroy essential records. In a risk review, what names the size of that possible harm?",
+    "question": "SDLC: A DevOps team releases small changes frequently using automation and feedback. What happens to requirements, design, and testing in this approach?",
+    "choices": [
+      "They become necessary only if the team uses containers",
+      "Automation removes the need to perform them",
+      "They remain necessary lifecycle activities, often repeated or overlapping",
+      "They wait until the team stops making releases"
+    ],
+    "answer": 2,
+    "conceptId": "sdlc/devops"
+  },
+  {
+    "question": "SDLC: An approval rule says that a request must be approved, but neither it nor any other rule says who may approve it. Which missing detail must the team obtain to make this rule complete?",
+    "choices": [
+      "Which people or roles are authorized to approve the request",
+      "Which person first suggested adding the feature",
+      "Which developer prefers the approval screen color",
+      "Which release announcement will describe the feature"
+    ],
+    "answer": 0,
+    "conceptId": "requirements/boundaries"
+  },
+  {
+    "question": "SDLC: An export failure is rare, but it could destroy essential records. Which risk term describes how serious that possible loss would be?",
     "choices": [
       "Likelihood",
-      "Execution time",
-      "Feature count",
+      "Test execution time",
+      "Number of features",
       "Impact"
     ],
     "answer": 3,
     "conceptId": "regression/risk"
   },
   {
-    "question": "SDLC: After a release, the team reviews user feedback and identifies a new business need. How should it use that information?",
+    "question": "SDLC: After a release, users describe a new business need that the team had not planned for. How should this feedback enter the software lifecycle?",
     "choices": [
-      "As proof that the original release must have failed",
-      "As input when considering another lifecycle iteration",
-      "As permission to skip requirements for the next change",
-      "As automatic approval to release the requested change"
+      "Treat it as proof that the earlier release failed every requirement",
+      "Use it as input when planning and clarifying a possible next iteration",
+      "Treat it as automatic approval to publish a change immediately",
+      "Use it to skip requirements analysis for the requested feature"
     ],
     "answer": 1,
     "conceptId": "sdlc/feedback"
   },
   {
-    "question": "SDLC: Before committing to a new app, a school checks available staff, expected cost, and major delivery risks. Which lifecycle activity is this?",
+    "question": "SDLC: Before approving a new dashboard project, a team checks staff availability, expected cost, and major delivery risks. Which lifecycle activity is it performing?",
     "choices": [
       "Deployment",
       "Development",
@@ -5140,7 +5140,7 @@
     "conceptId": "sdlc/planning"
   },
   {
-    "question": "SDLC: A hospital team has not started coding. It defines the system components, their data exchanges, and the planned screens. Which lifecycle activity is it doing?",
+    "question": "SDLC: A team has not started coding. It defines the components of a scheduling system, the data exchanged between them, and the planned screens. Which lifecycle activity does this describe?",
     "choices": [
       "Design",
       "Deployment",
@@ -5151,7 +5151,7 @@
     "conceptId": "sdlc/design"
   },
   {
-    "question": "SDLC: A warehouse system has an agreed design. A programmer turns that design into running software. Which lifecycle activity does this describe?",
+    "question": "SDLC: A programmer follows an agreed design to build the working inventory calculations in code. Which lifecycle activity is taking place?",
     "choices": [
       "Planning",
       "Requirements analysis",
@@ -5162,230 +5162,285 @@
     "conceptId": "sdlc/development"
   },
   {
-    "question": "SDLC: A payment requirement defines positive amounts but leaves zero amounts undefined. Before deciding whether a zero-amount test passes, what should QA do?",
+    "question": "SDLC: A payment requirement explains positive amounts but says nothing about an amount of zero. What must QA do before deciding whether a zero-amount test passes?",
     "choices": [
-      "Use the current program’s zero-amount result as the expected result",
-      "Get agreement on the intended zero-amount behavior",
-      "Assume that every zero-amount payment must be accepted",
-      "Assume that every zero-amount payment must be rejected"
+      "Copy the current program result into the expected result",
+      "Get agreement on the intended behavior for a zero amount",
+      "Assume zero must be accepted in every payment system",
+      "Assume zero must be rejected in every payment system"
     ],
     "answer": 1,
     "conceptId": "requirements/boundaries"
   },
   {
-    "question": "SDLC: A changed rule is shared by a web app and a mobile app. The affected web behavior passes, but mobile has not been checked. What should the impact review require next?",
+    "question": "SDLC: A shared eligibility rule changes for both a web app and a mobile app. The affected web checks pass, but no mobile check has run. What should the impact review add?",
     "choices": [
-      "Check the mobile behavior affected by the shared rule",
-      "Treat the web pass as coverage of both apps",
-      "Check only mobile settings unrelated to the changed rule",
-      "Exclude mobile because its caller is in another repository"
+      "Checks of the mobile behavior that uses the changed shared rule",
+      "A claim that passing web checks also cover the mobile app",
+      "Only mobile settings unrelated to eligibility",
+      "An exemption for mobile because it is stored in another repository"
     ],
     "answer": 0,
     "conceptId": "regression/impact"
   },
   {
-    "question": "SDLC: All 50 checks using retail accounts pass. The same change also affects business accounts, but none were tested. Which conclusion is justified?",
+    "question": "SDLC: All selected checks using retail accounts pass. The change also affects business accounts, but none were tested. Which statement accurately describes the evidence?",
     "choices": [
-      "The change works for every account type",
-      "Fifty passing checks remove the need for business coverage",
+      "Every account type is proven correct",
+      "Enough retail passes remove the need for business checks",
       "The untested business accounts are proven defective",
-      "Retail checks passed; affected business accounts still lack test evidence"
+      "The retail cases passed; affected business accounts still have no test evidence"
     ],
     "answer": 3,
     "conceptId": "regression/limits"
   },
   {
-    "question": "STLC: A library requirement says search must be fast. What should QA clarify before deciding whether a timed check passes?",
+    "question": "STLC: A scoring rule awards 2 points for each correct answer and no points for a wrong answer. A tester gives 3 correct and 1 wrong answer. Which expected total follows the rule?",
     "choices": [
-      "The planned color of the search button",
-      "The browser version without a time limit",
-      "The allowed response time and the conditions for measuring it",
-      "A time limit chosen after observing the current app"
+      "4 points",
+      "6 points",
+      "8 points",
+      "3 points"
     ],
-    "answer": 2,
+    "answer": 1,
     "conceptId": "requirements/rule"
   },
   {
-    "question": "STLC: A library is adding online renewals. Before writing tests, QA needs the agreed pass and fail conditions for the user story. What should QA read?",
+    "question": "STLC: Acceptance criteria require Save to show a confirmation and keep the new address after the page is reopened. A case checks only the confirmation. Which addition covers the missing condition?",
     "choices": [
-      "The latest execution log",
-      "The acceptance criteria",
-      "The release calendar",
-      "The team staffing list"
+      "Check the confirmation a second time",
+      "Record how many times Save was selected",
+      "Reopen the page and compare its address with the saved value",
+      "Check that the page title is visible"
     ],
-    "answer": 1,
+    "answer": 2,
     "conceptId": "requirements/acceptance"
   },
   {
-    "question": "STLC: An order form allows a quantity from 1 to 10, but the requirement says nothing about leaving quantity blank. What should QA do before judging the blank-input result?",
+    "question": "STLC: A form accepts whole-number ages from 18 through 65, including both ends. QA wants to check the first whole-number value above the allowed range. Which input fits?",
     "choices": [
-      "Use the current app result as the expected result",
-      "Treat blank input as zero without asking",
-      "Check only quantities from 1 to 10",
-      "Clarify the intended blank-input behavior and record it"
+      "64",
+      "65",
+      "18",
+      "66"
     ],
     "answer": 3,
     "conceptId": "requirements/boundaries"
   },
   {
-    "question": "STLC: A testing cycle has finished. QA must summarize what ran, important defects and remaining risks. Which document is the best fit?",
+    "question": "STLC: A completed cycle has 18 passed checks, 1 failed check and 1 blocked check. The failure affects checkout. Which summary best helps the team review the remaining risk?",
     "choices": [
-      "Test summary report",
-      "Test plan",
-      "One individual defect report",
-      "Test data catalog"
+      "Report all three outcomes and describe the checkout failure and blocked coverage",
+      "Report only the 18 passes because those checks completed successfully",
+      "Replace the failed and blocked outcomes with their planned finish dates",
+      "Describe only how the cases were originally designed"
     ],
     "answer": 0,
     "conceptId": "qa-artifacts/summary-report"
   },
   {
-    "question": "STLC: A rule locks an active account after three failed sign-ins. A test must submit and count all three failures from a fresh start. It currently begins with an account that is already locked. Which setup is needed for this full sequence?",
+    "question": "STLC: A test case says to enter a valid email and select Subscribe. It does not say what the application should do. What must be added so another tester can decide pass or fail?",
     "choices": [
-      "A locked account in a fresh browser",
-      "An account that already has two failed sign-ins",
-      "An active account with no earlier failed sign-ins",
-      "Any account whose name appears in the test log"
+      "The observed result from a prior run",
+      "The planned release date",
+      "The execution status from a prior run",
+      "The expected outcome from the agreed subscription rule"
     ],
-    "answer": 2,
+    "answer": 3,
     "conceptId": "manual/case"
   },
   {
-    "question": "STLC: An isolated test creates one temporary reader account. Cleanup must remove its test data while keeping shared sample accounts. Which cleanup fits?",
+    "question": "STLC: A test prepares an empty basket, adds one item and then removes its test data. No step compares the basket with an expected result. Which part is missing?",
     "choices": [
-      "Remove every account created that day",
-      "Remove only the temporary account this test created",
-      "Remove the shared sample accounts and keep the temporary account",
-      "Keep all accounts and clear only the browser history"
+      "Preparation of the starting state",
+      "The assertion that checks the basket result",
+      "The action that adds the item",
+      "Cleanup of the created data"
     ],
     "answer": 1,
     "conceptId": "manual/pattern"
   },
   {
-    "question": "STLC: After QA selects Save, the page shows Save failed. No server logs have been collected. Which defect-report statement stays within the available evidence?",
+    "question": "STLC: Two reports have the title Save fails. One uses an empty name; the other uses a valid name. What should QA do before treating them as the same defect?",
     "choices": [
-      "The page displayed Save failed after Save was selected",
-      "The database connection is definitely broken",
-      "The user account has definitely expired",
-      "The server is definitely out of storage"
+      "Merge them because their titles match",
+      "Keep only the report submitted later",
+      "Compare their inputs, steps and observed failures",
+      "Assume both reports prove a database fault"
     ],
-    "answer": 0,
-    "conceptId": "manual/defect"
+    "answer": 2,
+    "conceptId": "defect-workflow/triage"
   },
   {
-    "question": "STLC: A shop adds gift wrapping and changes checkout code. QA repeats previously working purchases without gift wrapping. What is the purpose of those repeated checks?",
+    "question": "STLC: A release adds file attachments to messages. An unchanged text-only message case passed before the release but fails on the new build with the same controlled data. What does this finding show?",
     "choices": [
-      "Prove only that the new wrapping option meets its requirement",
-      "Prepare the server for the first test",
-      "Replace the agreed checkout requirements",
-      "Find unwanted effects on existing purchase behavior"
+      "An existing behavior has broken after a change",
+      "Only the new attachment option needs testing",
+      "The old passing result proves the new build is correct",
+      "The failure must be ignored because the case is old"
     ],
-    "answer": 3,
+    "answer": 0,
     "conceptId": "regression/definition"
   },
   {
-    "question": "STLC: An empty search used to crash a catalog app. A fix is now on the test build. Which check directly confirms that specific fix?",
+    "question": "STLC: A server calculation changes. A mobile app uses that calculation, although its screen code is unchanged. Why should QA include the mobile total in targeted regression checks?",
     "choices": [
-      "Run only the full nonempty-search regression suite",
-      "Repeat the original empty-search case on the fixed build",
-      "Review only the new search-screen layout",
-      "Measure response time using unrelated long searches"
+      "Every screen must receive the same number of tests",
+      "The mobile app depends on the changed calculation",
+      "Unchanged screen code guarantees an unchanged result",
+      "Only new mobile features can reveal side effects"
     ],
     "answer": 1,
-    "conceptId": "regression/confirmation"
-  },
-  {
-    "question": "STLC: A shared tax calculation changes, but the team has not identified every feature that uses it. What should QA do before choosing the regression checks?",
-    "choices": [
-      "Give every feature the same number of checks",
-      "Check only the file that was edited",
-      "Trace the calculation to the features and outputs that depend on it",
-      "Choose checks only by alphabetical order"
-    ],
-    "answer": 2,
     "conceptId": "regression/impact"
   },
   {
-    "question": "STLC: Only one check can run before a handoff. The change affects frequently used delivery-address saving; an unchanged decorative icon has low impact. Which check should QA prioritize?",
+    "question": "STLC: After a pricing change, 30 regression checks open product pages but never compare prices. A smaller set checks the affected totals against agreed values. Which approach gives better evidence about pricing risk?",
     "choices": [
-      "The affected address-saving workflow with its important data checks",
-      "The shortest icon check because it finishes fastest",
-      "Whichever test name comes first alphabetically",
-      "The case with the greatest number of steps"
+      "Use the 30 checks because a larger count proves better coverage",
+      "Count only how quickly the product pages open",
+      "Prefer the checks that verify the affected totals",
+      "Ignore totals because every page is visible"
     ],
-    "answer": 0,
+    "answer": 2,
     "conceptId": "regression/risk"
   },
   {
-    "question": "STLC: A suite checks order creation and cancellation in Browser A with known data, and it passes. Which conclusion is supported?",
+    "question": "STLC: Mouse-based regression checks pass. The release must also support keyboard-only use, which those checks did not cover. Which additional check addresses that remaining risk?",
     "choices": [
-      "Every supported browser has passed",
-      "No defects remain anywhere in the product",
-      "The untested refund workflow must be faulty",
-      "The selected cases passed in the tested conditions; other coverage is still needed"
+      "Repeat only the same mouse clicks",
+      "Treat the mouse results as proof that keyboard use works",
+      "Remove the keyboard requirement from the report",
+      "Use only the keyboard to complete the required workflow"
     ],
     "answer": 3,
     "conceptId": "regression/limits"
   },
   {
-    "question": "STLC: A case requires an order status of Cancelled. The order card is visible, but its status is Pending. Which check detects this mismatch?",
+    "question": "STLC: A search fixture should return exactly the books Oak and Pine. The page shows two results: Oak and Elm. Which assertion catches the error that a count of two would miss?",
     "choices": [
-      "Check that the card is visible",
-      "Compare the dedicated status value with Cancelled",
-      "Check that exactly one card is present",
-      "Check that the order title is displayed"
+      "Compare the returned book names with exactly Oak and Pine",
+      "Check that the results area is visible",
+      "Check only that there are two results",
+      "Check that the search button can be selected"
     ],
-    "answer": 1,
+    "answer": 0,
     "conceptId": "assertions/meaning"
   },
   {
-    "question": "STLC: Each isolated test needs two known orders on its test server. A fresh browser still shows extra orders from an earlier run. What setup is missing?",
+    "question": "STLC: A stock test expects 2 items at its start. It passes alone but fails when a previous test has bought both items from the same test store. What setup makes the stock test independent?",
     "choices": [
-      "Clear only the browser history",
-      "Open another fresh browser window",
-      "Establish the required isolated server data and clean it up after the test",
-      "Reload the page until two orders happen to appear"
+      "Always run the stock test before every purchase test",
+      "Let the stock test accept whichever stock remains",
+      "Set up its own known stock of 2 items before it runs",
+      "Keep rerunning it until the shared stock happens to be 2"
     ],
     "answer": 2,
     "conceptId": "assertions/state"
   },
   {
-    "question": "STLC: Saving should show Saved within five seconds. The test should continue as soon as that status appears and fail if it is late. Which approach fits?",
+    "question": "STLC: A test report lists several passes but does not identify which cases ran. A reviewer needs evidence for requirement R-8. What should be added to make that coverage traceable?",
     "choices": [
-      "Observe the Saved status until it appears or the five-second limit expires",
-      "Wait five seconds and continue without checking status",
-      "Select Save again every second until a result appears",
-      "Read the status once immediately and never wait"
+      "Only a larger total number of passes",
+      "A link from each run result to its case and that case’s requirement ID",
+      "A screenshot of the report’s title",
+      "Only the planned release date"
+    ],
+    "answer": 1,
+    "conceptId": "qa-artifacts/traceability"
+  },
+  {
+    "question": "STLC: A test starts export E-12. The page still shows Completed for older export E-11 while E-12 is Pending. Which observation would establish completion of the export this test started?",
+    "choices": [
+      "The page contains Completed somewhere",
+      "E-11 has a downloadable file",
+      "A previous run’s screenshot shows Completed",
+      "E-12 itself changes to Completed"
+    ],
+    "answer": 3,
+    "conceptId": "reasoning-patterns/current-evidence"
+  },
+  {
+    "question": "STLC: A defect made an empty catalog search crash. The team has supplied a build containing the fix. Which test directly confirms this repair?",
+    "choices": [
+      "Repeat the empty-search steps that originally crashed",
+      "Run only searches containing a book title",
+      "Review only the catalog page colors",
+      "Measure an unrelated report’s load time"
     ],
     "answer": 0,
+    "conceptId": "regression/confirmation"
+  },
+  {
+    "question": "STLC: After Save, the required status is Saved within 5 seconds. The test should proceed when Saved appears and fail if the limit expires first. Which wait fits?",
+    "choices": [
+      "Pause for 5 seconds and continue without reading the status",
+      "Read the status once immediately and stop waiting",
+      "Check for Saved until it appears or the 5-second limit expires",
+      "Select Save repeatedly until any message appears"
+    ],
+    "answer": 2,
     "conceptId": "assertions/wait"
   },
   {
-    "question": "STLC: A case expects a confirmation code. During execution the tester observes Code not sent. Which field should record Code not sent?",
+    "question": "STLC: A case expects a confirmation code. The run instead displays Code not sent. In the execution record, where should the tester put that observed message?",
     "choices": [
-      "Expected result",
-      "Prerequisite",
+      "Requirement ID",
       "Actual result",
-      "Requirement identifier"
+      "Expected result",
+      "Prerequisite"
     ],
-    "answer": 2,
+    "answer": 1,
     "conceptId": "qa-artifacts/case-data"
   },
   {
-    "question": "STLC: A lead lists the test tasks and estimates when each will start and finish. Which part of the test plan holds these estimates?",
+    "question": "STLC: A test lead records each testing task with an estimated start and finish time. Which part of the test plan is being prepared?",
     "choices": [
-      "Test schedule",
+      "Defect summary",
       "Test scope",
       "Environment requirements",
-      "Defect summary"
+      "Test schedule"
     ],
-    "answer": 0,
+    "answer": 3,
     "conceptId": "qa-artifacts/plan"
   },
   {
-    "question": "STLC: A file-import case needs a sample file containing known valid and invalid rows. Which test resource describes that file and its values?",
+    "question": "STLC: This team allows Verified only after QA confirms a repair on the fixed build. The developer has marked Fixed, but QA has only the older build. What is needed before Verified?",
     "choices": [
-      "Staffing allocation",
-      "Hardware capacity",
+      "A passing comment from the developer alone",
+      "A failure repeated only on the older build",
+      "A passing repeat of the original failing check on the fixed build",
+      "The planned release date"
+    ],
+    "answer": 2,
+    "conceptId": "defect-workflow/states"
+  },
+  {
+    "question": "STLC: QA selects Save and observes Save failed. Server logs are not available. Which report statement is supported by what QA observed?",
+    "choices": [
+      "The server definitely has no storage left",
+      "Selecting Save displayed the message Save failed",
+      "The account definitely expired",
+      "The database connection definitely failed"
+    ],
+    "answer": 1,
+    "conceptId": "manual/defect"
+  },
+  {
+    "question": "STLC: Quantity may be 1 through 10, but the requirement does not explain a blank quantity. Before marking the blank-input check pass or fail, what should QA do?",
+    "choices": [
+      "Ask for the intended blank-input behavior and record the answer",
+      "Use zero as the expected value without agreement",
+      "Copy the current output into the expectation",
+      "Skip every quantity check"
+    ],
+    "answer": 0,
+    "conceptId": "requirements/boundaries"
+  },
+  {
+    "question": "STLC: A file-import check needs a prepared file with known valid and invalid rows. Which resource category should describe that file and the values it contains?",
+    "choices": [
+      "Personnel assignments",
+      "Hardware requirements",
       "Tool installation",
       "Test data"
     ],
@@ -5393,128 +5448,216 @@
     "conceptId": "qa-artifacts/case-data"
   },
   {
-    "question": "STLC: This cycle checks library renewals but leaves new-member registration for a later cycle. Which planning item records that boundary?",
+    "question": "STLC: An invoice screen and its exported file share a rounding function. The original defect case passes after a repair. Which additional checks cover both affected uses?",
     "choices": [
-      "Execution status",
-      "Test scope",
-      "Test author",
-      "Observed result"
-    ],
-    "answer": 1,
-    "conceptId": "qa-artifacts/plan"
-  },
-  {
-    "question": "STLC: Case TC-7 checks borrowing requirement BR-4. Which case field should contain BR-4 so a reviewer can follow the link?",
-    "choices": [
-      "Tester initials",
-      "Run duration",
-      "Requirement identifier",
-      "Screenshot file name"
-    ],
-    "answer": 2,
-    "conceptId": "qa-artifacts/traceability"
-  },
-  {
-    "question": "STLC: This team marks a defect Verified only after a tester confirms the fix on the fixed build. The developer marks Fixed, but QA still has the older build. What should QA do?",
-    "choices": [
-      "Verify it using the developer comment",
-      "Obtain the fixed build and repeat the original check",
-      "Verify it because the older build still fails",
-      "Close it without executing the check"
-    ],
-    "answer": 1,
-    "conceptId": "defect-workflow/states"
-  },
-  {
-    "question": "STLC: A defect report has the build, environment and expected and actual results, but another tester cannot repeat the failure. The input and action sequence are missing. What should QA add?",
-    "choices": [
-      "A higher priority label",
-      "The number of older defects",
-      "Only a new screenshot title",
-      "The exact input and ordered reproduction steps"
-    ],
-    "answer": 3,
-    "conceptId": "defect-workflow/triage"
-  },
-  {
-    "question": "STLC: An approved change replaces the label Inactive with Archived. The build shows Archived, but an old case still expects Inactive. What should QA do?",
-    "choices": [
-      "Review and update the expected label to the approved rule, then rerun",
-      "Report the build as faulty using only the old expectation",
-      "Record Inactive as the actual result",
-      "Remove the case without replacing its coverage"
+      "Check both screen and file values against the approved rounding rule",
+      "Repeat only the original failing input",
+      "Check only the unrelated help page",
+      "Run the same number of tests on every feature"
     ],
     "answer": 0,
-    "conceptId": "qa-artifacts/traceability"
-  },
-  {
-    "question": "STLC: A rounding function is shared by an invoice screen and its exported file. The original defect check passes after a fix. Which regression checks should QA add for these affected uses?",
-    "choices": [
-      "Repeat only the original defect input",
-      "Test only the unrelated help page",
-      "Check both outputs against the approved expected rounded values",
-      "Give every product feature the same number of tests"
-    ],
-    "answer": 2,
     "conceptId": "regression/impact"
   },
   {
-    "question": "STLC: A test fails and later passes on the same build and input, with no fix between the runs. What should QA keep and investigate?",
+    "question": "STLC: The current cycle includes library renewals and excludes new-member registration until a later cycle. Which test-plan item should record these boundaries?",
     "choices": [
-      "Only the later pass, labeled as a fixed defect",
-      "Both results with their run conditions and supporting evidence",
-      "Either output as the new required result",
-      "Only the failure, treated as proof of a permanent fault"
+      "Observed result",
+      "Execution status",
+      "Test scope",
+      "Test author"
     ],
-    "answer": 1,
-    "conceptId": "reasoning-patterns/current-evidence"
+    "answer": 2,
+    "conceptId": "qa-artifacts/plan"
   },
   {
-    "question": "ServiceNow: A Record Producer must copy the form's Details answer into the new Incident's Description. The tester enters Laptop will not start in Details. The Incident is created, but Description is empty. Which check failed?",
+    "question": "ServiceNow: An office cannot use its email service. The immediate goal is to restore normal service so staff can work again. Which process primarily serves this goal?",
     "choices": [
-      "Record creation",
-      "Field mapping",
-      "Approval routing",
-      "Duplicate prevention"
+      "Problem Management",
+      "Incident Management",
+      "Knowledge Management",
+      "Request Management"
     ],
     "answer": 1,
-    "conceptId": "servicenow-foundations/catalog-producer"
+    "conceptId": "servicenow-foundations/processes"
   },
   {
-    "question": "ServiceNow: A company configures a Record Producer to create an HR Case. Valid submission creates an Incident instead. What should the tester report?",
+    "question": "ServiceNow: A support team restores a printer after each outage, but the same fault keeps returning. A separate investigation must find the underlying cause. Which process fits that investigation?",
     "choices": [
-      "The correct target record was created",
-      "Every Record Producer must create an Incident",
-      "The configured target-table rule failed",
-      "A valid submission must create both records"
+      "Request Management",
+      "Service Catalog",
+      "Incident Management",
+      "Problem Management"
+    ],
+    "answer": 3,
+    "conceptId": "servicenow-foundations/processes"
+  },
+  {
+    "question": "ServiceNow: An employee orders an offered keyboard through the company catalog. No existing service is broken. Which process primarily handles fulfilling this product request?",
+    "choices": [
+      "Request Management",
+      "Problem Management",
+      "Incident Management",
+      "Knowledge Management"
+    ],
+    "answer": 0,
+    "conceptId": "servicenow-foundations/processes"
+  },
+  {
+    "question": "ServiceNow: A test offering is a Record Producer configured to create only an Incident directly. Its approved design requires no request record or approval task. Submission creates the correct Incident. What should the tester expect about the other records?",
+    "choices": [
+      "A missing request record is always a defect",
+      "An approval task is required for every catalog form",
+      "No request record or approval task is required by this design",
+      "Both extra records must exist before the Incident is valid"
     ],
     "answer": 2,
     "conceptId": "servicenow-foundations/catalog-producer"
   },
   {
-    "question": "ServiceNow: Company policy blocks deployment of Retired assets and leaves their status unchanged. An API tries to deploy a Retired laptop. Which status should remain?",
+    "question": "ServiceNow: Company policy keeps previous asset assignees in history while showing only the current owner. A laptop moves from User A to User B. The current owner is correct, but saved history no longer includes User A. Which requirement failed?",
     "choices": [
-      "Deployed",
+      "The current-owner update",
+      "The asset-history retention rule",
+      "The purchase quantity rule",
+      "The asset retirement rule"
+    ],
+    "answer": 1,
+    "conceptId": "servicenow-foundations/asset-lifecycle"
+  },
+  {
+    "question": "ServiceNow: A company blocks deployment until a laptop has been received into inventory. A laptop is still Ordered and has not been received. An API deployment attempt must leave its state unchanged. What state should remain?",
+    "choices": [
       "Received",
-      "Ordered",
-      "Retired"
+      "Deployed",
+      "Retired",
+      "Ordered"
     ],
     "answer": 3,
     "conceptId": "servicenow-foundations/asset-lifecycle"
   },
   {
-    "question": "ServiceNow: An inventory policy counts only assets in Received as available. There are 3 Received, 2 Reserved and 1 Deployed laptops. How many are available?",
+    "question": "ServiceNow: A company forbids internal notes in customer resolution emails. An email goes to the correct contact at the correct time but includes an internal note. How should the content check be marked?",
     "choices": [
-      "6",
-      "5",
-      "3",
-      "1"
+      "Fail because forbidden content was sent",
+      "Pass because the contact was correct",
+      "Pass if the note is removed from the case later",
+      "Pass because the timing was correct"
+    ],
+    "answer": 0,
+    "conceptId": "servicenow-foundations/notifications-privacy"
+  },
+  {
+    "question": "ServiceNow: For this Configuration Management Database update, omitting Room preserves it and sending Room as null clears it. A server starts in Room 12. One update omits Room; the next explicitly sends null. What should Room be after each update?",
+    "choices": [
+      "Empty after both updates",
+      "Room 12 after both updates",
+      "Room 12 first, then empty",
+      "Empty first, then Room 12"
     ],
     "answer": 2,
+    "conceptId": "servicenow-foundations/cmdb-relationships"
+  },
+  {
+    "question": "ServiceNow: A configured request workflow must set a declined request to Rejected and create no fulfillment task. A manager declines it. The saved state is Rejected, but a new fulfillment task exists. Which check failed?",
+    "choices": [
+      "The saved request state",
+      "Prevention of a fulfillment task after decline",
+      "The presence of the manager's decline",
+      "The request state because it must be Approved"
+    ],
+    "answer": 1,
+    "conceptId": "servicenow-foundations/approvals"
+  },
+  {
+    "question": "ServiceNow: A company requires Scheduled state and approval for the current risk before implementation. Changing risk invalidates the old approval. A Scheduled change gets a new risk value and has not been reapproved. What should happen on an implementation attempt?",
+    "choices": [
+      "Proceed because Scheduled is enough",
+      "Proceed because it was approved before the risk changed",
+      "Treat the risk edit as a new approval",
+      "Block implementation until the current risk is approved"
+    ],
+    "answer": 3,
+    "conceptId": "servicenow-foundations/approvals"
+  },
+  {
+    "question": "ServiceNow: In a configured onboarding workflow, users with only the IT role may complete IT tasks, while HR tasks require the HR role. A user has only IT. Which completion action should be allowed?",
+    "choices": [
+      "Complete an IT task only",
+      "Complete an HR task only",
+      "Complete both IT and HR tasks",
+      "Complete neither type of task"
+    ],
+    "answer": 0,
+    "conceptId": "servicenow-foundations/approvals"
+  },
+  {
+    "question": "ServiceNow: A valid integration request supplies 3750 cents. This integration is configured to store the equivalent amount in dollars, with 100 cents per dollar. What value should be saved in the dollar field?",
+    "choices": [
+      "3750.00",
+      "375000.00",
+      "37.50",
+      "3.75"
+    ],
+    "answer": 2,
+    "conceptId": "servicenow-foundations/integrations"
+  },
+  {
+    "question": "ServiceNow: This API contract rejects an invalid category with HTTP 400, writes an error log and creates no Incident. The response and log are correct, but an Incident was saved for the rejected request. Which check failed?",
+    "choices": [
+      "The HTTP response",
+      "Prevention of the forbidden Incident",
+      "The required error log",
+      "Detection that the category is invalid"
+    ],
+    "answer": 1,
+    "conceptId": "servicenow-foundations/integrations"
+  },
+  {
+    "question": "ServiceNow: In this continuous Service Level Agreement policy, P2 starts at 09:00. A change to P1 at 09:10 cancels P2 and starts a new P1 timer. There are no pauses or resets; all times are on the same day and in the same time zone. At 09:25, what is correct?",
+    "choices": [
+      "P2 remains active with 25 elapsed minutes",
+      "P1 has 25 elapsed minutes and P2 is canceled",
+      "P1 has 0 elapsed minutes and P2 is canceled",
+      "P1 has 15 elapsed minutes and P2 is canceled"
+    ],
+    "answer": 3,
+    "conceptId": "servicenow-foundations/sla"
+  },
+  {
+    "question": "ServiceNow: An integration keeps one Incident per alert key and compares versions within that key. Key A is version 9, Open; key B is version 2, Open. A version 3 Resolved event arrives for B. Only higher versions may update. What should remain?",
+    "choices": [
+      "A stays version 9 Open; B becomes version 3 Resolved",
+      "Both keys become version 3 Resolved",
+      "B stays version 2 Open because A is version 9",
+      "A second B record is created at version 3 Resolved"
+    ],
+    "answer": 0,
+    "conceptId": "servicenow-foundations/event-ordering"
+  },
+  {
+    "question": "ServiceNow: A Record Producer must save the form's Details answer in Incident Description. The submitted Details say Screen flickers. An Incident exists, but its saved Description is blank. Which requirement failed?",
+    "choices": [
+      "Creating an Incident record",
+      "Copying the answer into the target field",
+      "Selecting the approval group",
+      "Keeping an external key unique"
+    ],
+    "answer": 1,
+    "conceptId": "servicenow-foundations/catalog-producer"
+  },
+  {
+    "question": "ServiceNow: An inventory rule counts only Received laptops as available. The list contains 4 Received, 2 Reserved and 3 Deployed laptops. How many laptops should the available count show?",
+    "choices": [
+      "9",
+      "6",
+      "3",
+      "4"
+    ],
+    "answer": 3,
     "conceptId": "servicenow-foundations/asset-lifecycle"
   },
   {
-    "question": "ServiceNow: A creation rule assigns Major Incident only when both Impact and Urgency are High; otherwise it keeps Service Desk. A new Incident has High Impact and Low Urgency. Which group is expected?",
+    "question": "ServiceNow: A company's creation rule selects Major Incident only if both Impact and Urgency are High. Otherwise the group stays Service Desk. A new Incident has Low Impact and High Urgency. Which group is expected?",
     "choices": [
       "Service Desk",
       "Major Incident",
@@ -5525,223 +5668,80 @@
     "conceptId": "servicenow-foundations/record-rules"
   },
   {
-    "question": "ServiceNow: A notification is configured only for the first transition to Resolved. The case is already Resolved when an agent edits its Description. What should happen?",
+    "question": "ServiceNow: A resolution email is configured only for the first transition to Resolved. A case is already Resolved when an agent changes its Description. What resolution-email behavior is expected?",
     "choices": [
-      "Send a new resolution email to the contact",
-      "Send a new resolution email to the assignee",
-      "Send a new resolution email to all agents",
-      "Send no new resolution email"
+      "Send to the contact again",
+      "Send to the previous assignee",
+      "Send no new resolution email",
+      "Send to every agent"
     ],
-    "answer": 3,
+    "answer": 2,
     "conceptId": "servicenow-foundations/notifications-privacy"
   },
   {
-    "question": "ServiceNow: Configuration Management Database updates identify servers by serial number, not display name. Two servers share the name AppHost but have different serial numbers. What is correct?",
+    "question": "ServiceNow: A Configuration Management Database import matches servers by serial number. Server records share display name WebNode, but their serial numbers are S100 and S200. How many server records should represent them?",
     "choices": [
-      "Merge them because the names match",
-      "Keep two records because the configured identities differ",
-      "Discard the second because every display name must be unique",
-      "Replace the first server's serial number with the second"
-    ],
-    "answer": 1,
-    "conceptId": "servicenow-foundations/cmdb-relationships"
-  },
-  {
-    "question": "ServiceNow: The Configuration Management Database must show Payroll running on Server S. Server S has the right attributes, but Payroll is linked to Server T. Which check failed?",
-    "choices": [
-      "The relationship's target server",
-      "Server S's attribute values",
-      "The existence of Server S",
-      "The number of Payroll records"
-    ],
-    "answer": 0,
-    "conceptId": "servicenow-foundations/cmdb-relationships"
-  },
-  {
-    "question": "ServiceNow: Implementation requires both Scheduled state and valid approval. A change has valid approval but remains Draft. What should happen when implementation is attempted?",
-    "choices": [
-      "Implement because approval alone is enough",
-      "Implement first and schedule afterward",
-      "Cancel every approval record",
-      "Block implementation until the change is Scheduled"
+      "One, because their display names match",
+      "None, because matching names are invalid",
+      "One, keeping only the newest serial number",
+      "Two, because their configured identities differ"
     ],
     "answer": 3,
+    "conceptId": "servicenow-foundations/cmdb-relationships"
+  },
+  {
+    "question": "ServiceNow: A change may be implemented only when it is Scheduled and has valid approval. Approval is valid, but the record is still Draft. What should an implementation attempt do?",
+    "choices": [
+      "Start because approval is valid",
+      "Wait until the change is Scheduled",
+      "Start and schedule it afterward",
+      "Delete the valid approval"
+    ],
+    "answer": 1,
     "conceptId": "servicenow-foundations/approvals"
   },
   {
-    "question": "ServiceNow: Policy allows only HR-role users to edit confidential HR notes through either the form or API. A support user lacks that role. The Edit button is hidden, but the API saves the user's note change. What is true?",
+    "question": "ServiceNow: Company policy requires the HR role to edit confidential HR notes through the form or API. A user without HR sees no Edit control, yet an API call saves that user's note change. Which check failed?",
     "choices": [
-      "Access control passed because the button was hidden",
-      "Server-side permission enforcement failed",
-      "The API may ignore the role rule",
-      "Every support user must receive the HR role"
+      "Server/API enforcement of the role restriction",
+      "Hiding the Edit control",
+      "Assigning the requester as contact",
+      "Displaying the note-edit button to HR users"
     ],
-    "answer": 1,
+    "answer": 0,
     "conceptId": "servicenow-foundations/access"
   },
   {
-    "question": "ServiceNow: An integration must copy the incoming owner ID to the asset's Owner field. It creates the correct asset but saves a different owner ID. How should the checks be marked?",
+    "question": "ServiceNow: A configured integration must reject an invalid category with HTTP 400, create no Incident and save an error log. It returns 400 and saves no Incident, but the required error entry is absent. What failed?",
     "choices": [
-      "Record creation failed; owner mapping passed",
-      "Both checks failed",
-      "Record creation passed; owner mapping failed",
-      "Both checks passed because the asset exists"
+      "The no-Incident check",
+      "The response-code check",
+      "The error-logging check",
+      "Every check passed"
     ],
     "answer": 2,
     "conceptId": "servicenow-foundations/integrations"
   },
   {
-    "question": "ServiceNow: Invalid categories must return HTTP 400, create no Incident and write an error log. The response is 400 and no Incident exists, but no error was logged. Which check failed?",
-    "choices": [
-      "Error logging",
-      "The HTTP error response",
-      "Prevention of the Incident record",
-      "Rejection of the invalid category"
-    ],
-    "answer": 0,
-    "conceptId": "servicenow-foundations/integrations"
-  },
-  {
-    "question": "ServiceNow: A Service Level Agreement timer starts at 10:00 and pauses at 10:10. This policy excludes paused time. It is still paused at 10:30. How much time should it show?",
+    "question": "ServiceNow: A continuous Service Level Agreement timer starts at 14:00 and stops at resolution at 14:18. There are no pauses or other timing changes; all times are on the same day and in the same time zone. What elapsed time should it show at 14:30?",
     "choices": [
       "30 minutes",
-      "20 minutes",
-      "0 minutes",
-      "10 minutes"
-    ],
-    "answer": 3,
-    "conceptId": "servicenow-foundations/sla"
-  },
-  {
-    "question": "ServiceNow: A Service Level Agreement timer starts at 11:00. Policy stops it at resolution, which occurs at 11:12. What elapsed time should remain when checked at 11:20?",
-    "choices": [
-      "20 minutes",
       "12 minutes",
-      "8 minutes",
-      "0 minutes"
+      "0 minutes",
+      "18 minutes"
     ],
-    "answer": 1,
+    "answer": 3,
     "conceptId": "servicenow-foundations/sla"
   },
   {
-    "question": "ServiceNow: An integration keeps one Incident per alert key and accepts only newer versions. Key K is at version 4, Open. Version 5 arrives with state Resolved. What should remain?",
+    "question": "ServiceNow: An integration keeps one Incident per alert key and accepts only higher versions. Key R is already version 7, Resolved. A delayed version 4 Open arrives, followed by a retry of version 7 Resolved. What should remain?",
     "choices": [
-      "One K at version 4, Open",
-      "Two K records",
-      "One K at version 5, Resolved",
-      "One K at version 5, Open"
-    ],
-    "answer": 2,
-    "conceptId": "servicenow-foundations/event-ordering"
-  },
-  {
-    "question": "ServiceNow: A support team keeps reusable how-to articles for common issues. Which area organizes and maintains those articles?",
-    "choices": [
-      "Incident Management",
-      "Service Catalog",
-      "Knowledge Management",
-      "Change Management"
-    ],
-    "answer": 2,
-    "conceptId": "servicenow-foundations/processes"
-  },
-  {
-    "question": "ServiceNow: QA follows a laptop from purchase through ownership changes to retirement. Which area mainly manages this lifecycle?",
-    "choices": [
-      "IT Asset Management",
-      "Customer Service Management",
-      "Service Level Management",
-      "HR Service Delivery"
-    ],
-    "answer": 0,
-    "conceptId": "servicenow-foundations/asset-lifecycle"
-  },
-  {
-    "question": "ServiceNow: Employees submit a catalog-style form that is configured to create an Incident directly in its table. What is this form's item type?",
-    "choices": [
-      "Knowledge article",
-      "Response Service Level Agreement",
-      "Assignment group",
-      "Record Producer"
-    ],
-    "answer": 3,
-    "conceptId": "servicenow-foundations/catalog-producer"
-  },
-  {
-    "question": "ServiceNow: Policy saves Description edits but ignores attempts to change the fixed Incident Number. One API request changes both fields. What should be stored?",
-    "choices": [
-      "Edited Description and original Number",
-      "Original Description and edited Number",
-      "Edited Description and edited Number",
-      "Original Description and original Number"
-    ],
-    "answer": 0,
-    "conceptId": "servicenow-foundations/record-rules"
-  },
-  {
-    "question": "ServiceNow: Automatic group assignment runs only when an Incident is created. An authorized agent later reassigns it and edits Description. Which group should remain?",
-    "choices": [
-      "The original group",
-      "The agent's authorized new group",
-      "No group",
-      "Both groups"
+      "One R at version 4 Open",
+      "One R at version 7 Resolved",
+      "Two R records at version 7 Resolved",
+      "One R at version 7 Open"
     ],
     "answer": 1,
-    "conceptId": "servicenow-foundations/record-rules"
-  },
-  {
-    "question": "ServiceNow: A case-assignment notice must go only to the new assignee. The case moves from Sam to Taylor. Who should receive this notice?",
-    "choices": [
-      "Sam only",
-      "Sam and Taylor",
-      "Taylor only",
-      "The requester only"
-    ],
-    "answer": 2,
-    "conceptId": "servicenow-foundations/notifications-privacy"
-  },
-  {
-    "question": "ServiceNow: An upgrade changes catalog approvals. Fulfillment is forbidden before approval. Incident creation still works. Which test set best checks the changed approval behavior?",
-    "choices": [
-      "Pending and approved requests, including fulfillment tasks",
-      "Approved requests only",
-      "Incident creation only",
-      "Catalog search results only"
-    ],
-    "answer": 0,
-    "conceptId": "servicenow-foundations/approvals"
-  },
-  {
-    "question": "ServiceNow: Three laptops were ordered, two received and one of those deployed. Policy calls received but undeployed laptops available. Which totals are correct?",
-    "choices": [
-      "Received 3; available 2; due 0",
-      "Received 2; available 1; due 1",
-      "Received 2; available 2; due 1",
-      "Received 1; available 1; due 2"
-    ],
-    "answer": 1,
-    "conceptId": "servicenow-foundations/asset-lifecycle"
-  },
-  {
-    "question": "ServiceNow: Incident read access requires group membership. Its Budget field also requires Finance. A user has Finance but lacks the group membership. What can the user read?",
-    "choices": [
-      "Neither the Incident nor Budget",
-      "The Incident and Budget",
-      "The Incident without Budget",
-      "Budget without the Incident"
-    ],
-    "answer": 0,
-    "conceptId": "servicenow-foundations/access"
-  },
-  {
-    "question": "ServiceNow: An integration keeps one Incident per key and accepts only higher versions. Key Z is already version 8, Resolved. Delayed version 5 arrives, then version 8 is retried. What remains?",
-    "choices": [
-      "One Z at version 5, Open",
-      "Two Z records at version 8, Resolved",
-      "One Z at version 8, Open",
-      "One Z at version 8, Resolved"
-    ],
-    "answer": 3,
     "conceptId": "servicenow-foundations/event-ordering"
   }
 ]
