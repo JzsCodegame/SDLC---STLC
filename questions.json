@@ -317,304 +317,304 @@
     "explanation": "count is one shared static field. Each constructor adds one, so two objects leave it at 2."
   },
   {
-    "question": "Git: you edited a file. Which command shows changed files before you commit?",
+    "question": "Git: A test file and a notes file are both edited. You want the next commit to include only the test file. What should you do first?",
     "choices": [
-      "git status",
-      "git log",
-      "git branch",
-      "git remote"
+      "Stage both files.",
+      "Stage the test file only.",
+      "Commit before staging either file.",
+      "Push the current branch."
     ],
-    "answer": 0,
+    "answer": 1,
     "conceptId": "git-workflow/states",
-    "explanation": "git status reports the current working-tree and staging-area state."
+    "explanation": "Staging selects the content for the next commit."
   },
   {
-    "question": "Git: a file is already staged. Which command records it in local history?",
+    "question": "Git: You stage version A of a test file. Then you edit it to version B without staging it again. What will a plain git commit record for that file?",
     "choices": [
-      "git commit",
-      "git add",
-      "git push",
-      "git clone"
+      "The edited version B",
+      "Both versions as two commits",
+      "No version of the file",
+      "The staged version A"
     ],
-    "answer": 0,
+    "answer": 3,
     "conceptId": "git-workflow/states",
-    "explanation": "git commit records the staged snapshot in the local repository history."
+    "explanation": "The next commit records the staged version, even when the working file has changed again."
   },
   {
-    "question": "Git: you want to develop a feature on a separate line of work. What should you use?",
+    "question": "Git: You meant to stage one file, but you are unsure whether you selected an extra file. Which action checks your selection without changing it?",
     "choices": [
-      "Git branch",
-      "Git remote",
-      "Git tag",
-      "Git log"
+      "Run git status and read the staged list.",
+      "Run git add for the extra file.",
+      "Run git commit and inspect the result.",
+      "Run git push to check with the remote."
     ],
     "answer": 0,
     "conceptId": "git-workflow/states",
-    "explanation": "A branch provides a separate line of development that can later be merged."
+    "explanation": "The staged list in git status shows what has been selected without modifying it."
   },
   {
-    "question": "Git: before saving a commit, you want to inspect the working-tree summary. Which command fits?",
+    "question": "Git: Your intended change is staged. You need a saved revision in local history now, and your teammate will review it later. What should you do now?",
     "choices": [
-      "git status",
-      "git log",
-      "git branch",
-      "git remote"
+      "Push without committing.",
+      "Run git status only.",
+      "Make a local commit.",
+      "Create a new branch without committing."
     ],
-    "answer": 0,
+    "answer": 2,
     "conceptId": "git-workflow/states",
-    "explanation": "git status reports the current working-tree and staging-area state."
+    "explanation": "A commit records the staged snapshot locally. You can share it later."
   },
   {
-    "question": "Git: your staged changes are ready. Which command saves their snapshot locally?",
+    "question": "Git: You committed your fix locally. A teammate checks the shared repository and cannot find that commit. You have not shared it yet. What should you do?",
     "choices": [
-      "git commit",
-      "git add",
-      "git push",
-      "git clone"
+      "Stage the same file again.",
+      "Push the branch that contains the commit.",
+      "Rerun git status on your computer.",
+      "Create a second local commit with the same goal."
     ],
-    "answer": 0,
+    "answer": 1,
     "conceptId": "git-workflow/states",
-    "explanation": "git commit records the staged snapshot in the local repository history."
+    "explanation": "Pushing the branch shares its commits with the remote repository."
   },
   {
-    "question": "Git: a teammate needs an independent line of development within the repository. Which concept fits?",
+    "question": "Git: Main must stay at its current revision while you work on a new ticket check in the same repository. Where should you record the new commits?",
     "choices": [
-      "Git branch",
-      "Git remote",
-      "Git tag",
-      "Git log"
+      "On main, as local commits",
+      "In the staging area instead of history",
+      "On a feature branch",
+      "On a renamed main branch"
     ],
-    "answer": 0,
+    "answer": 2,
     "conceptId": "git-workflow/states",
-    "explanation": "A branch provides a separate line of development that can later be merged."
+    "explanation": "A feature branch is a separate line of development in the same repository."
   },
   {
-    "question": "Git: you want to see which files are staged and which are unstaged. Which command fits?",
+    "question": "Git: You successfully push only a feature branch. The team has not merged it, and no automatic merge is configured. Where should a reviewer find the new commit?",
     "choices": [
-      "git status",
-      "git log",
-      "git branch",
-      "git remote"
+      "On the shared feature branch",
+      "On shared main because push moved it",
+      "Only on your computer",
+      "Only in the remote repository’s staging area"
     ],
     "answer": 0,
     "conceptId": "git-workflow/states",
-    "explanation": "git status reports the current working-tree and staging-area state."
+    "explanation": "The pushed feature branch now contains the commit on the remote."
   },
   {
-    "question": "Git: after git add, which command creates a local history entry?",
+    "question": "Git: Git reports that you pushed a feature branch successfully. A teammate asks whether that revision was deployed to the test environment. What evidence answers that question?",
     "choices": [
-      "git commit",
-      "git add",
-      "git push",
-      "git clone"
+      "The successful push message alone",
+      "The name of the feature branch",
+      "A screenshot of a staged file",
+      "A deployment result for that revision and environment"
     ],
-    "answer": 0,
+    "answer": 3,
     "conceptId": "git-workflow/states",
-    "explanation": "git commit records the staged snapshot in the local repository history."
+    "explanation": "A successful push shares a revision; a matching deployment result establishes where it was released."
   },
   {
-    "question": "Git: you want to prepare changes separately from main. Which concept helps?",
+    "question": "Git: A file was edited and saved. You have not staged or committed it. Which part of Git’s workflow contains the new file content?",
     "choices": [
-      "Git branch",
-      "Git remote",
-      "Git tag",
-      "Git log"
+      "The staging area",
+      "Local commit history",
+      "The working tree",
+      "The shared repository"
     ],
-    "answer": 0,
+    "answer": 2,
     "conceptId": "git-workflow/states",
-    "explanation": "A branch provides a separate line of development that can later be merged."
+    "explanation": "A saved edit changes the working copy first."
   },
   {
-    "question": "Git: after an edit, you want a summary of the repository's current changes. Which command fits?",
+    "question": "Git: You are already on the intended feature branch. Your edit is saved but has never been staged. Which order records and shares that edit?",
     "choices": [
-      "git status",
-      "git log",
-      "git branch",
-      "git remote"
+      "Commit, stage the edit, then push.",
+      "Stage the edit, commit it, then push.",
+      "Push, stage the edit, then stop.",
+      "Stage the edit, push, then commit locally."
     ],
-    "answer": 0,
+    "answer": 1,
     "conceptId": "git-workflow/states",
-    "explanation": "git status reports the current working-tree and staging-area state."
+    "explanation": "The edit becomes staged content, then a commit, then a shared commit."
   },
   {
-    "question": "Git: you want to record the staged version before sharing it. Which command fits?",
+    "question": "Git: Git status shows a modified test file but no staged changes. You want that edit to appear in the next plain commit. What is missing?",
     "choices": [
-      "git commit",
-      "git add",
-      "git push",
-      "git clone"
+      "Create a new remote repository.",
+      "Push the branch before committing.",
+      "Open a review request for the local edit.",
+      "Stage the modified test file."
     ],
-    "answer": 0,
+    "answer": 3,
     "conceptId": "git-workflow/states",
-    "explanation": "git commit records the staged snapshot in the local repository history."
+    "explanation": "The modified content must be selected before the plain commit can include it."
   },
   {
-    "question": "Git: two features need separate development histories before merging. Which concept helps?",
+    "question": "Git: You have two local commits on a feature branch and a third edit that has never been committed. The feature branch pushes successfully. What can a teammate find in its shared history?",
     "choices": [
-      "Git branch",
-      "Git remote",
-      "Git tag",
-      "Git log"
+      "Both commits, with the uncommitted edit still on your computer.",
+      "Only the newer commit because pushing replaces all previous history.",
+      "Both commits and the uncommitted edit as a third revision.",
+      "The uncommitted edit only because it is the newest work."
     ],
     "answer": 0,
     "conceptId": "git-workflow/states",
-    "explanation": "A branch provides a separate line of development that can later be merged."
+    "explanation": "A successful push shares the recorded branch history. The uncommitted edit is still outside it."
   },
   {
-    "question": "Git: which command shows the working-tree and staging summary?",
+    "question": "Git: An approved test is staged. An unfinished README change is saved but remains unstaged. What will a plain git commit do?",
     "choices": [
-      "git status",
-      "git clone",
-      "git init",
-      "git remote"
+      "Record both files because they were saved.",
+      "Record the staged test and leave the README edit outside this commit.",
+      "Record the README only because its edit is unfinished.",
+      "Share both files with the remote immediately."
     ],
-    "answer": 0,
+    "answer": 1,
     "conceptId": "git-workflow/states",
-    "explanation": "git status summarizes current changes and staging state."
+    "explanation": "A plain commit records the staged snapshot; the unfinished edit remains local in the working tree."
   },
   {
-    "question": "Git: you edited report.txt. Which command stages that file for the next commit?",
+    "question": "Git: A teammate sends you the address of the shared Git repository used to exchange commits. What does that address identify?",
     "choices": [
-      "git add",
-      "git push",
-      "git log",
-      "git branch"
+      "A working-tree file",
+      "A local feature branch",
+      "A remote repository",
+      "An entry in the staging area"
     ],
-    "answer": 0,
+    "answer": 2,
     "conceptId": "git-workflow/states",
-    "explanation": "git add stages selected file content for a later commit; supply the intended path when running it."
+    "explanation": "A remote is another repository location used to exchange commits."
   },
   {
-    "question": "Git: which command records the staged snapshot in local history?",
+    "question": "Git: The team created a feature branch before starting work. A teammate then committed the fix while still on main. No one has transferred or merged it. Which history now contains the fix?",
     "choices": [
-      "git commit",
-      "git pull",
-      "git clone",
-      "git fetch"
+      "The feature branch only because the team created it first",
+      "The remote’s main branch even without a push",
+      "The staging area only because it was prepared there",
+      "Main’s local history"
     ],
-    "answer": 0,
+    "answer": 3,
     "conceptId": "git-workflow/states",
-    "explanation": "git commit records the staged snapshot as a new local commit."
+    "explanation": "A commit records the fix on the branch where it was made. The other branch being available does not place the commit there."
   },
   {
-    "question": "Git: your commits are saved locally. Which command sends them to a remote?",
+    "question": "Git: Your local commit succeeds. The network disconnects before the push sends it. Which state should you expect?",
     "choices": [
-      "git push",
-      "git status",
-      "git add",
-      "git log"
+      "The commit is in local history, and the remote has not received it.",
+      "The remote has the commit even though it was never sent.",
+      "The push failure deletes the local commit.",
+      "The staged changes were never committed."
     ],
     "answer": 0,
     "conceptId": "git-workflow/states",
-    "explanation": "git push sends commits and updates the selected reference in a remote repository when permitted."
+    "explanation": "Recording a local revision and sharing it are separate operations."
   },
   {
-    "question": "Git: you want to check whether files still need staging. Which command fits?",
+    "question": "Git: A teammate must inspect the exact recorded version you reviewed yesterday. The feature branch has since received another commit. What should you send?",
     "choices": [
-      "git status",
-      "git clone",
-      "git init",
-      "git remote"
+      "Only the current feature branch name",
+      "Only the name of the file you looked at",
+      "The identifier of the commit you reviewed",
+      "The order in which you opened the files"
     ],
-    "answer": 0,
-    "conceptId": "git-workflow/states",
-    "explanation": "git status summarizes current changes and staging state."
+    "answer": 2,
+    "conceptId": "tools/git",
+    "explanation": "The commit identifier points to the specific recorded revision even after the branch moves forward."
   },
   {
-    "question": "Git: which command adds selected file content to the staging area?",
+    "question": "Git: A test passed on revision A. The branch now includes revision B, which changes the behavior being checked. Can A’s result prove B passes?",
     "choices": [
-      "git add",
-      "git push",
-      "git log",
-      "git branch"
+      "Yes. Both revisions are on the same branch.",
+      "No. Look for a test run connected to revision B.",
+      "Yes. A commit automatically runs and passes all tests.",
+      "Yes. The test name has not changed."
     ],
-    "answer": 0,
-    "conceptId": "git-workflow/states",
-    "explanation": "git add stages selected file content for a later commit; supply the intended path when running it."
+    "answer": 1,
+    "conceptId": "tools/git",
+    "explanation": "A run is evidence about the revision it actually checked."
   },
   {
-    "question": "Git: files are staged and ready to save as a new local revision. Which command fits?",
+    "question": "Git: A test began failing after a scoring update. The team first wants to see exactly what files changed in that update. Which evidence should they inspect?",
     "choices": [
-      "git commit",
-      "git pull",
-      "git clone",
-      "git fetch"
+      "The changed-file list and diff for the scoring update’s commit",
+      "A screenshot showing only the failed result",
+      "The name of the branch alone",
+      "The time the report was opened"
     ],
     "answer": 0,
-    "conceptId": "git-workflow/states",
-    "explanation": "git commit records the staged snapshot as a new local commit."
+    "conceptId": "tools/git",
+    "explanation": "The recorded revision identifies the change that can be compared with the previous revision."
   },
   {
-    "question": "Git: you want to share the commits on your branch with its remote. Which command fits?",
+    "question": "Git: One teammate gives you a commit for a new check. Another asks what the recorded commit itself proves. Which statement is accurate?",
     "choices": [
-      "git push",
-      "git status",
-      "git add",
-      "git log"
+      "It proves the check passed.",
+      "It proves that the check ran on the test server.",
+      "It proves the whole application was tested.",
+      "It identifies a recorded revision. A test result needs separate evidence."
     ],
-    "answer": 0,
-    "conceptId": "git-workflow/states",
-    "explanation": "git push sends commits and updates the selected reference in a remote repository when permitted."
+    "answer": 3,
+    "conceptId": "tools/git",
+    "explanation": "Version history identifies the revision; test evidence describes actual execution."
   },
   {
-    "question": "Git: before committing, you want to inspect the current file-change summary. Which command fits?",
+    "question": "Git: You want the existing project on your computer so you can read its files and history. You do not need a second hosted repository. Which action fits?",
     "choices": [
-      "git status",
-      "git clone",
-      "git init",
-      "git remote"
+      "Fork the repository on the hosting service.",
+      "Clone the repository.",
+      "Rename a branch.",
+      "Open a pull request."
     ],
-    "answer": 0,
-    "conceptId": "git-workflow/states",
-    "explanation": "git status summarizes current changes and staging state."
+    "answer": 1,
+    "conceptId": "github-foundations/repository-fork",
+    "explanation": "A clone creates a local copy of the repository."
   },
   {
-    "question": "Git: before committing a changed file, which command prepares its content in the index?",
+    "question": "Git: You cloned your hosted fork to a laptop. You now push a fix to a branch in that fork. Which repository history can show your fix before any upstream merge?",
     "choices": [
-      "git add",
-      "git push",
-      "git log",
-      "git branch"
+      "Upstream main immediately because the fork came from it.",
+      "Only the laptop clone even after the push succeeds.",
+      "The fork’s branch history; upstream has not received a merge.",
+      "Both repositories’ main branches because the branch was pushed."
     ],
-    "answer": 0,
-    "conceptId": "git-workflow/states",
-    "explanation": "git add stages selected file content for a later commit; supply the intended path when running it."
+    "answer": 2,
+    "conceptId": "github-foundations/repository-fork",
+    "explanation": "The fork is a separate hosted repository. Pushing to it does not automatically change upstream."
   },
   {
-    "question": "Git: which command creates a local commit from the staged changes?",
+    "question": "Git: A teammate cloned the project onto a laptop and says that action gave the team a separate feature branch. What should you clarify?",
     "choices": [
-      "git commit",
-      "git pull",
-      "git clone",
-      "git fetch"
+      "Cloning makes a local repository copy; a feature branch is a separate line of work.",
+      "Cloning creates a new hosted repository.",
+      "Cloning automatically merges the feature into main.",
+      "Cloning creates a review request for the feature."
     ],
     "answer": 0,
-    "conceptId": "git-workflow/states",
-    "explanation": "git commit records the staged snapshot as a new local commit."
+    "conceptId": "github-foundations/repository-fork",
+    "explanation": "Repository copies and development branches serve distinct purposes."
   },
   {
-    "question": "Git: a teammate needs access to your local commits on the remote server. Which command fits?",
+    "question": "Git: A feature’s pull request now has the required approval and passing check. The team says the request has not been merged. What do the two completed checks establish?",
     "choices": [
-      "git push",
-      "git status",
-      "git add",
-      "git log"
+      "The feature branch has already joined main.",
+      "The revision is already deployed to the test environment.",
+      "The review must be repeated because the check passed.",
+      "The stated merge conditions have been met; the change is still awaiting the merge."
     ],
-    "answer": 0,
-    "conceptId": "git-workflow/states",
-    "explanation": "git push sends commits and updates the selected reference in a remote repository when permitted."
+    "answer": 3,
+    "conceptId": "github-foundations/review-protection",
+    "explanation": "Passing the gates makes the proposed revision eligible. Performing the merge is a separate action."
   },
   {
-    "question": "Git: after making an edit, which command reports its current state?",
+    "question": "Git: A test-fix pull request also lists an unexpected README change. The check passed. What should a reviewer do before approving?",
     "choices": [
-      "git status",
-      "git clone",
-      "git init",
-      "git remote"
+      "Approve because a passing check settles whether each file belongs.",
+      "Inspect the commit title alone and ignore its changed files.",
+      "Read the README change in the proposed diff and confirm that it belongs with the fix.",
+      "Read the last release notes for main instead of the proposed changes."
     ],
-    "answer": 0,
-    "conceptId": "git-workflow/states",
-    "explanation": "git status summarizes current changes and staging state."
+    "answer": 2,
+    "conceptId": "github-foundations/review-protection",
+    "explanation": "The proposed diff lists the actual edits. The reviewer can check whether the extra file is within scope."
   },
   {
     "question": "GitHub: your branch is ready for review before merging. Which feature should you open?",
