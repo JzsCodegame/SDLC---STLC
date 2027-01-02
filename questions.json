@@ -1819,305 +1819,304 @@
     "explanation": "A short, broad readiness check of a new build is smoke testing; it does not establish full coverage."
   },
   {
-    "question": "Agile & Scrum: At the start of a Sprint, the team agrees its goal and chooses work. Which event is this?",
+    "question": "Agile & Scrum: The Sprint Goal is to stop customers from paying twice for one order. The team has room for one of these equally sized backlog items. Which item most directly supports the goal?",
     "choices": [
-      "Sprint Planning",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Retrospective"
+      "Add receipt filters to the order history.",
+      "Show customers an estimate of their shipping cost.",
+      "Prevent a second payment when a customer clicks Pay again.",
+      "Add a contact form to the payments help page."
     ],
-    "answer": 0,
+    "answer": 2,
     "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Sprint Planning is where the team agrees the Sprint Goal and selects work for the coming Sprint."
+    "explanation": "Preventing a second charge directly supports the Sprint Goal."
   },
   {
-    "question": "Agile & Scrum: The team shows a usable product update to stakeholders and discusses feedback. Which event is this?",
+    "question": "Agile & Scrum: A ticket form works in a demo. The Definition of Done requires it to save requests in the shared app, and that link is unfinished. How should the team classify the form?",
     "choices": [
-      "Sprint Review",
-      "Sprint Planning",
-      "Daily Scrum",
-      "Backlog refinement"
+      "It is unfinished work because real request saving is still missing.",
+      "It is a usable Increment because the mock screen can be demonstrated.",
+      "It is a usable Increment once stakeholders say they like the mock screen.",
+      "It is ready for release because the screen looks complete."
     ],
     "answer": 0,
     "conceptId": "agile-foundations/review-increment",
-    "explanation": "Sprint Review inspects the usable product result with stakeholders and uses their feedback."
+    "explanation": "The form still needs to satisfy the shared application's request-saving requirement before it can count as Done."
   },
   {
-    "question": "Agile & Scrum: The team discusses how to work together better next Sprint. Which event is this?",
+    "question": "Agile & Scrum: The team adds a setup checklist to reduce test-environment failures on the first run. Which measure would best show whether the checklist helped?",
     "choices": [
-      "Sprint Retrospective",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Planning"
+      "The average time customers spend on the checkout page.",
+      "The number of stories stakeholders suggest at Sprint Review.",
+      "The total number of product features released that month.",
+      "Share of comparable first runs that fail, before and after."
     ],
-    "answer": 0,
+    "answer": 3,
     "conceptId": "agile-foundations/retrospective",
-    "explanation": "The Sprint Retrospective focuses on improving how the team works."
+    "explanation": "Compare the percentage of similar first runs that fail. This accounts for a change in how many runs the team attempts."
   },
   {
-    "question": "Agile & Scrum: The team selects backlog items for its next Sprint. Which event should it use?",
+    "question": "Agile & Scrum: The team has conflicting requests from support and sales. In Scrum, who is accountable for how the Product Backlog is ordered?",
     "choices": [
-      "Sprint Planning",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Retrospective"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Sprint Planning is where the team agrees the Sprint Goal and selects work for the coming Sprint."
-  },
-  {
-    "question": "Agile & Scrum: Stakeholders inspect the completed product update with the team. Which event fits?",
-    "choices": [
-      "Sprint Review",
-      "Sprint Planning",
-      "Daily Scrum",
-      "Backlog refinement"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/review-increment",
-    "explanation": "Sprint Review inspects the usable product result with stakeholders and uses their feedback."
-  },
-  {
-    "question": "Agile & Scrum: The team decides how to improve its handoffs after a difficult Sprint. Which event fits?",
-    "choices": [
-      "Sprint Retrospective",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Planning"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/retrospective",
-    "explanation": "The Sprint Retrospective focuses on improving how the team works."
-  },
-  {
-    "question": "Agile & Scrum: A new Sprint is starting. The team discusses its goal and the work it can take on. Which event is this?",
-    "choices": [
-      "Sprint Planning",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Retrospective"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Sprint Planning is where the team agrees the Sprint Goal and selects work for the coming Sprint."
-  },
-  {
-    "question": "Agile & Scrum: The team wants feedback on a usable product change before deciding what to do next. Which event fits?",
-    "choices": [
-      "Sprint Review",
-      "Sprint Planning",
-      "Daily Scrum",
-      "Backlog refinement"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/review-increment",
-    "explanation": "Sprint Review inspects the usable product result with stakeholders and uses their feedback."
-  },
-  {
-    "question": "Agile & Scrum: The team looks back at its process and chooses one improvement to try. Which event fits?",
-    "choices": [
-      "Sprint Retrospective",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Planning"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/retrospective",
-    "explanation": "The Sprint Retrospective focuses on improving how the team works."
-  },
-  {
-    "question": "Agile & Scrum: The team plans the goal and work for the coming Sprint. Which event is it holding?",
-    "choices": [
-      "Sprint Planning",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Retrospective"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Sprint Planning is where the team agrees the Sprint Goal and selects work for the coming Sprint."
-  },
-  {
-    "question": "Agile & Scrum: Users and stakeholders discuss the latest usable product result with the team. Which event fits?",
-    "choices": [
-      "Sprint Review",
-      "Sprint Planning",
-      "Daily Scrum",
-      "Backlog refinement"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/review-increment",
-    "explanation": "Sprint Review inspects the usable product result with stakeholders and uses their feedback."
-  },
-  {
-    "question": "Agile & Scrum: The team discusses a repeated communication problem and agrees a better approach. Which event fits?",
-    "choices": [
-      "Sprint Retrospective",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Planning"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/retrospective",
-    "explanation": "The Sprint Retrospective focuses on improving how the team works."
-  },
-  {
-    "question": "Agile & Scrum: Which event creates the plan for the upcoming Sprint?",
-    "choices": [
-      "Sprint Planning",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Retrospective"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Sprint Planning is where the team agrees the Sprint Goal and selects work for the coming Sprint."
-  },
-  {
-    "question": "Agile & Scrum: At the start of a two-week Sprint, the team chooses its goal and selected work. Which event is this?",
-    "choices": [
-      "Sprint Planning",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Retrospective"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Sprint Planning is where the team agrees the Sprint Goal and selects work for the coming Sprint."
-  },
-  {
-    "question": "Agile & Scrum: The Product Backlog is ordered. The team now selects work for this Sprint. Which event fits?",
-    "choices": [
-      "Sprint Planning",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Retrospective"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Sprint Planning is where the team agrees the Sprint Goal and selects work for the coming Sprint."
-  },
-  {
-    "question": "Agile & Scrum: The team meets at the start of a Sprint to agree what it aims to achieve. Which event fits?",
-    "choices": [
-      "Sprint Planning",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Retrospective"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Sprint Planning is where the team agrees the Sprint Goal and selects work for the coming Sprint."
-  },
-  {
-    "question": "Agile & Scrum: The team considers its capacity while choosing the next Sprint's work. Which event is this?",
-    "choices": [
-      "Sprint Planning",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Retrospective"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Sprint Planning is where the team agrees the Sprint Goal and selects work for the coming Sprint."
-  },
-  {
-    "question": "Agile & Scrum: The team agrees a Sprint Goal and how to begin the work. Which event supports this?",
-    "choices": [
-      "Sprint Planning",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Retrospective"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Sprint Planning is where the team agrees the Sprint Goal and selects work for the coming Sprint."
-  },
-  {
-    "question": "Agile & Scrum: A new Sprint starts Monday. The team meets to plan its goal and work. Which event is this?",
-    "choices": [
-      "Sprint Planning",
-      "Daily Scrum",
-      "Sprint Review",
-      "Sprint Retrospective"
-    ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Sprint Planning is where the team agrees the Sprint Goal and selects work for the coming Sprint."
-  },
-  {
-    "question": "Agile & Scrum: Which statement best describes an Agile way of working?",
-    "choices": [
-      "Follow one fixed sequence for the entire project",
-      "Work together across the skills needed to deliver value",
-      "Finish every requirement before any development starts",
-      "Keep requirements unchanged after the project starts"
+      "The Scrum Master.",
+      "The Product Owner.",
+      "The developers as a group.",
+      "The stakeholders who submitted the requests."
     ],
     "answer": 1,
-    "aiGenerated": true,
     "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Agile values collaboration and adapting as the team learns. It does not require a fixed, unchangeable project plan."
+    "explanation": "The Product Owner is accountable for effective Product Backlog management, including its order."
   },
   {
-    "question": "Agile & Scrum: Who is accountable for ordering product work by value and priority?",
+    "question": "Agile & Scrum: At Sprint Review, a feature that meets the Definition of Done works as agreed. Stakeholders suggest adding a confirmation email as a follow-up. What should happen to the suggestion?",
     "choices": [
-      "Product Owner",
-      "Scrum Master",
-      "Development Team",
-      "Stakeholder"
+      "Extend the current Sprint until the email has shipped.",
+      "Capture the email as possible Product Backlog work and discuss its value.",
+      "Record the suggestion only as a team-process action for the Retrospective.",
+      "Treat the email as automatically selected for the next Sprint."
+    ],
+    "answer": 1,
+    "conceptId": "agile-foundations/review-increment",
+    "explanation": "Sprint Review feedback can shape future product work. The new idea can be considered with the rest of the Product Backlog."
+  },
+  {
+    "question": "Agile & Scrum: At the Daily Scrum, developers learn that the test data needed for the Sprint Goal is missing. They can prepare the data together this morning. What should they do in this event?",
+    "choices": [
+      "Ask stakeholders to rank all the next Sprint's features.",
+      "Save the issue for the Retrospective and keep today's plan as written.",
+      "Report the missing data and keep working on unrelated items.",
+      "Adapt today’s plan to prepare the missing data."
+    ],
+    "answer": 3,
+    "conceptId": "agile-foundations/retrospective",
+    "explanation": "The Daily Scrum helps developers adapt their immediate plan to keep moving toward the Sprint Goal."
+  },
+  {
+    "question": "Agile & Scrum: The team selects notification fixes in Sprint Planning. A useful reporting change is out of scope for that Sprint's goal and capacity. Where should the reporting change go?",
+    "choices": [
+      "Keep it in the ordered Product Backlog for future consideration.",
+      "Add it to this Sprint's selected work as a requirement.",
+      "Mark it complete because the team discussed it.",
+      "Remove it from the Product Backlog because it missed this Sprint."
     ],
     "answer": 0,
     "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "The Product Owner is accountable for ordering the Product Backlog. Other people can provide input."
+    "explanation": "Unselected product work stays in the Product Backlog, where its order can be reviewed later."
   },
   {
-    "question": "Agile & Scrum: Which artifact is the ordered list of work for the whole product?",
+    "question": "Agile & Scrum: An integrated update meets the Definition of Done on Tuesday. The Sprint Review is Friday, and the team's release conditions have already been met. Which statement is correct?",
     "choices": [
-      "Product Backlog",
-      "Sprint Backlog",
-      "Increment",
-      "Burndown Chart"
+      "The team must wait for Friday because Sprint Review is the approval gate.",
+      "The team may release it only after discussing its tools and process at the Retrospective.",
+      "The team may release the update on Tuesday and discuss the outcome at Sprint Review.",
+      "The team must defer release to the next Sprint Planning event."
+    ],
+    "answer": 2,
+    "conceptId": "agile-foundations/review-increment",
+    "explanation": "A usable Increment may be released before Sprint Review when applicable release conditions are satisfied."
+  },
+  {
+    "question": "Agile & Scrum: During the last three Sprints, QA received stories without the setup notes it needed. The team wants to agree on a better handoff for the next Sprint. Which event gives them that opportunity?",
+    "choices": [
+      "Sprint Retrospective.",
+      "Sprint Review.",
+      "Sprint Planning.",
+      "Daily Scrum."
+    ],
+    "answer": 0,
+    "conceptId": "agile-foundations/retrospective",
+    "explanation": "The Retrospective lets the team examine a repeated process problem and agree on an improvement."
+  },
+  {
+    "question": "Agile & Scrum: The team wants to improve account recovery. It has capacity for two similarly sized changes, and four ordered backlog items all support that goal. What is the sound planning decision?",
+    "choices": [
+      "Select all four because each supports the same goal.",
+      "Select the two lowest-priority items solely because they appear later in the list.",
+      "Set the goal now and postpone selecting any work until Sprint Review.",
+      "Discuss which two items best advance the goal and make a plan the team can carry out."
+    ],
+    "answer": 3,
+    "conceptId": "agile-foundations/planning-backlog",
+    "explanation": "Sprint Planning brings purpose, ordering and capacity together when selecting achievable work."
+  },
+  {
+    "question": "Agile & Scrum: The Definition of Done for a new search filter requires it to work in the shared application and pass the team's checks. Which evidence best shows that requirement is met?",
+    "choices": [
+      "The filter worked in a design prototype and received positive comments.",
+      "The filter code was approved and still needs to be integrated.",
+      "The merged filter works in the shared application and the required checks passed.",
+      "The Sprint board shows the item as complete while the checks are still running."
+    ],
+    "answer": 2,
+    "conceptId": "agile-foundations/review-increment",
+    "explanation": "Working in the shared application plus passing the required checks establishes the conditions given in the question."
+  },
+  {
+    "question": "Agile & Scrum: A Daily Scrum agenda asks everyone to recite all their completed tasks to a manager. The developers want a discussion that helps them act today. Which agenda best fits the event?",
+    "choices": [
+      "Review the team’s tools and agree on a longer-term improvement for the next Sprint.",
+      "Inspect progress toward the Sprint Goal and adapt today’s plan.",
+      "Show completed product work to stakeholders and collect their feedback.",
+      "Reorder the full Product Backlog before choosing a new Sprint Goal."
+    ],
+    "answer": 1,
+    "conceptId": "agile-foundations/retrospective",
+    "explanation": "The Daily Scrum is for inspecting progress toward the Sprint Goal and adapting the plan."
+  },
+  {
+    "question": "Agile & Scrum: The team agrees its Sprint Goal and selects work that fits its capacity. It stops before discussing how to deliver any of it. Which remaining part should they cover?",
+    "choices": [
+      "An initial approach for how they will do the selected work.",
+      "A demo script for stakeholders to use at Sprint Review.",
+      "A final record of what the team learned in the Retrospective.",
+      "An ordered list limited to items outside this Sprint."
     ],
     "answer": 0,
     "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "The Product Backlog holds ordered product work. The Sprint Backlog is the plan for the current Sprint."
+    "explanation": "Sprint Planning includes how to accomplish the selected work. The Developers make that delivery plan."
   },
   {
-    "question": "Agile & Scrum: Done work adds a usable result to the product. What is that result called?",
+    "question": "Agile & Scrum: Stakeholders want to see whether a completed return flow meets their needs. Which agenda best uses Sprint Review?",
     "choices": [
-      "Increment",
-      "Product Backlog",
-      "Daily Scrum",
-      "Story point estimate"
+      "Review each developer's task list and agree on tomorrow's assignments.",
+      "Review how the team handled disagreements and select a process experiment.",
+      "Show the working return flow and ask stakeholders what it means for future work.",
+      "Show the plan for the next Sprint and request approval before selecting work."
+    ],
+    "answer": 2,
+    "conceptId": "agile-foundations/review-increment",
+    "explanation": "A working outcome gives stakeholders a basis for feedback that can guide future product decisions."
+  },
+  {
+    "question": "Agile & Scrum: The team tries a faster test-data handoff. Setup is quicker, but missing entries caused extra rework. What should the team do at the next Retrospective?",
+    "choices": [
+      "Keep the change as written and track setup speed alone.",
+      "Drop the change and count every delay as a product defect.",
+      "Keep collecting numbers and postpone discussing the handoff until release day.",
+      "Inspect both effects, adjust the handoff, and measure it again."
+    ],
+    "answer": 3,
+    "conceptId": "agile-foundations/retrospective",
+    "explanation": "The Sprint Retrospective lets the team inspect the effect of its improvement and refine how it works."
+  },
+  {
+    "question": "Agile & Scrum: Support learns that many customers cannot recover their accounts on mobile. The request already exists low in the Product Backlog. What next step fits Agile adaptation and Scrum accountability?",
+    "choices": [
+      "Move the item directly into the current Sprint without a team discussion.",
+      "Keep its order until the original release plan ends.",
+      "Close the request and discuss the customer issue only as a team-process concern.",
+      "Share the evidence with the Product Owner and reassess where the item belongs."
+    ],
+    "answer": 3,
+    "conceptId": "agile-foundations/planning-backlog",
+    "explanation": "New evidence can change priorities. The Product Owner is accountable for ordering the backlog and can use input from the team."
+  },
+  {
+    "question": "Agile & Scrum: A return page and its service each work on their own, but the page cannot send a real return request. What would make the feature a usable Increment?",
+    "choices": [
+      "Have each group repeat its separate demo for the same stakeholders.",
+      "Integrate the flow and verify it meets the Definition of Done.",
+      "Move both groups' tasks into the same column on the Sprint board.",
+      "Get agreement on a new Sprint Goal that mentions returns."
+    ],
+    "answer": 1,
+    "conceptId": "agile-foundations/review-increment",
+    "explanation": "A usable Increment is integrated. The complete return flow must meet the team's Definition of Done."
+  },
+  {
+    "question": "Agile & Scrum: QA often starts testing without the required sample accounts. The team is choosing a Retrospective action it can try and inspect next Sprint. Which proposal works best?",
+    "choices": [
+      "Assign a person to prepare the sample accounts before testing and track setup delays.",
+      "Ask QA to carry on and discuss the issue again if someone mentions it.",
+      "Add a reminder to work faster without changing how accounts are prepared.",
+      "Spend the next Sprint counting how many product features were completed."
+    ],
+    "answer": 0,
+    "conceptId": "agile-foundations/retrospective",
+    "explanation": "The action changes the handoff and gives the team a specific result to inspect."
+  },
+  {
+    "question": "Agile & Scrum: The team is planning several related password-reset items. Which statement is the clearest Sprint Goal for that work?",
+    "choices": [
+      "Complete the three tickets currently assigned to the developers.",
+      "Create a new reset button and change the wording on the sign-in page.",
+      "Customers can recover a locked account without calling support.",
+      "Schedule one meeting about account access during the Sprint."
+    ],
+    "answer": 2,
+    "conceptId": "agile-foundations/planning-backlog",
+    "explanation": "This describes the outcome the selected work should make possible for customers."
+  },
+  {
+    "question": "Agile & Scrum: An accessible filter was released before the Sprint Review. Users have already reported what works and what needs improvement. What should the team do at Sprint Review?",
+    "choices": [
+      "Cancel the event because the feature is already in use.",
+      "Review the live outcome with stakeholders and adapt future work.",
+      "Use the Review only to obtain approval for the release that already happened.",
+      "Discuss only whether the developers' tools caused delays."
+    ],
+    "answer": 1,
+    "conceptId": "agile-foundations/review-increment",
+    "explanation": "Sprint Review is an opportunity to inspect product results and adapt future work, including after early release."
+  },
+  {
+    "question": "Agile & Scrum: Two people remember a missed QA handoff differently. The team wants to prevent a repeat. What approach fits the Retrospective?",
+    "choices": [
+      "Ask a stakeholder to choose which person was responsible before discussing the handoff.",
+      "Limit the discussion to the final number of features delivered.",
+      "Replace the Retrospective with an announcement of the next Sprint's tasks.",
+      "Look at how the handoff worked, then agree on a clearer signal that everyone can use."
+    ],
+    "answer": 3,
+    "conceptId": "agile-foundations/retrospective",
+    "explanation": "The Retrospective inspects team interactions and processes so the team can improve them."
+  },
+  {
+    "question": "Agile & Scrum: The Product Backlog is already ordered. Someone says this gives the team a complete plan for the upcoming Sprint. What does Sprint Planning still need to establish?",
+    "choices": [
+      "The results of product checks that will run at the end of this Sprint.",
+      "The feedback stakeholders will provide on the finished Increment.",
+      "The Sprint’s value, which work to select, and how to deliver it.",
+      "The process improvement the team will decide after working through this Sprint."
+    ],
+    "answer": 2,
+    "conceptId": "agile-foundations/planning-backlog",
+    "explanation": "Sprint Planning establishes why the Sprint matters. The Developers select achievable work with input from the Product Owner and plan how to deliver it."
+  },
+  {
+    "question": "Agile & Scrum: An address validator is integrated, usable on its own, and meets the Definition of Done. An unrelated file export is unfinished. Which work can count as part of the Increment?",
+    "choices": [
+      "The address validator only.",
+      "Both items, because each received development work.",
+      "The export only, because it is still being developed.",
+      "Neither item until every item selected for the Sprint is finished."
     ],
     "answer": 0,
     "conceptId": "agile-foundations/review-increment",
-    "explanation": "An Increment is a usable addition to the product that meets the Definition of Done."
+    "explanation": "The address validator meets the stated requirements for usable integrated work. The unrelated export is unfinished."
   },
   {
-    "question": "Agile & Scrum: Stakeholders suggest several new features. Who is accountable for ordering them in the Product Backlog?",
+    "question": "Agile & Scrum: The team has four observations from the Sprint. Which one is most directly about improving how the team works at the Retrospective?",
     "choices": [
-      "Product Owner",
-      "Scrum Master",
-      "Development Team",
-      "Stakeholder"
+      "Stakeholders want search results to show product availability.",
+      "Customers found the returns button hard to locate.",
+      "The completed billing screen uses labels customers find confusing.",
+      "Different setup instructions repeatedly delayed the team’s testing handoff."
     ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "Stakeholders can suggest needs, but the Product Owner remains accountable for backlog ordering."
+    "answer": 3,
+    "conceptId": "agile-foundations/retrospective",
+    "explanation": "Conflicting instructions are evidence about the team's shared process and tools."
   },
   {
-    "question": "Agile & Scrum: The team needs the ordered list of future product work, not just this Sprint's plan. Which artifact should it read?",
+    "question": "Agile & Scrum: Today the developers need to adjust their plan to protect the Sprint Goal. At Sprint end, they want to improve how they share test data. Which two events fit, in order?",
     "choices": [
-      "Product Backlog",
-      "Sprint Backlog",
-      "Increment",
-      "Burndown Chart"
+      "Sprint Review, then Daily Scrum.",
+      "Daily Scrum, then Sprint Retrospective.",
+      "Sprint Retrospective, then Sprint Planning.",
+      "Sprint Planning, then Sprint Review."
     ],
-    "answer": 0,
-    "conceptId": "agile-foundations/planning-backlog",
-    "explanation": "The Product Backlog covers the product's ordered work. A Sprint Backlog covers the selected work and plan for one Sprint."
+    "answer": 1,
+    "conceptId": "agile-foundations/retrospective",
+    "explanation": "The Daily Scrum helps adapt the current plan. The Retrospective plans improvements to how the team works."
   },
   {
     "question": "Requirements: A user must be able to reset a password by email. What type of requirement describes this behavior?",
